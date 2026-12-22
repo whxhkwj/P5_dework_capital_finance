@@ -1,0 +1,120 @@
+=== P5 Phase2 Agent4 delivery module run ===
+agent dir: /home/user/p2_work/P5_work_20261222/phase2_20261223/agents/p2_delivery
+macro paths cached: 45
+grid rows: 23085
+failures: 20512 / 23085
+zoo rows: 188
+paths rows: 6000
+--- summary ---
+{
+  "existing": {
+    "n": 3645,
+    "pass_rate": 0.3034293552812071,
+    "n_pass": 1106,
+    "min_minC": 0.06304961422076585,
+    "min_Omega": 0.404164193722858,
+    "pass_low_fiscal": 0.24362139917695474
+  },
+  "universal": {
+    "n": 7290,
+    "pass_rate": 0.08449931412894376,
+    "n_pass": 616,
+    "min_minC": 0.04608,
+    "min_Omega": 0.13866242394397632,
+    "pass_low_fiscal": 0.04979423868312757
+  },
+  "nit": {
+    "n": 7290,
+    "pass_rate": 0.10246913580246914,
+    "n_pass": 747,
+    "min_minC": 0.0619032575985701,
+    "min_Omega": 0.30048207053485293,
+    "pass_low_fiscal": 0.040740740740740744
+  },
+  "public_goods": {
+    "n": 3645,
+    "pass_rate": 0.013443072702331962,
+    "n_pass": 49,
+    "min_minC": 0.0576,
+    "min_Omega": 0.15500879268127704,
+    "pass_low_fiscal": 0.0
+  },
+  "combo": {
+    "n": 1215,
+    "pass_rate": 0.04526748971193416,
+    "n_pass": 55,
+    "min_minC": 0.04797747136547205,
+    "min_Omega": 0.22422988525807763,
+    "pass_low_fiscal": 0.0
+  }
+}
+--- low gA=.10 / low fiscal ---
+{
+  "existing": {
+    "n": 405,
+    "n_pass": 108
+  },
+  "universal": {
+    "n": 810,
+    "n_pass": 22
+  },
+  "nit": {
+    "n": 810,
+    "n_pass": 36
+  },
+  "public_goods": {
+    "n": 405,
+    "n_pass": 0
+  },
+  "combo": {
+    "n": 135,
+    "n_pass": 0
+  }
+}
+--- min passing combos (low gA/low fiscal) ---
+{
+  "existing": {
+    "mu": 0.8,
+    "phi": 0.8,
+    "leak": 0.2,
+    "omit": 0.0,
+    "univ_rate": null,
+    "taper": null,
+    "bridge_on": false,
+    "Omega_min": 1.0533877085882526,
+    "minC": 0.36738734899796865,
+    "A_end_over_GDP": 0.35001871035540627,
+    "route": "B",
+    "terminal": "T_tax"
+  },
+  "universal": {
+    "mu": 0.8,
+    "phi": null,
+    "leak": 0.0,
+    "omit": 0.05,
+    "univ_rate": 0.5,
+    "taper": null,
+    "bridge_on": true,
+    "Omega_min": 1.019911650174288,
+    "minC": 0.38,
+    "A_end_over_GDP": 0.5250187103554063,
+    "route": "C",
+    "terminal": "T_mixed"
+  },
+  "nit": {
+    "mu": 0.8,
+    "phi": 0.5,
+    "leak": 0.0,
+    "omit": 0.0,
+    "univ_rate": null,
+    "taper": 0.5,
+    "bridge_on": false,
+    "Omega_min": 1.0091418858794414,
+    "minC": 0.4,
+    "A_end_over_GDP": 0.35001871035540627,
+    "route": "B",
+    "terminal": "T_tax"
+  },
+  "public_goods": null,
+  "combo": null
+}

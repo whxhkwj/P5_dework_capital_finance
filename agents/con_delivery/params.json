@@ -1,0 +1,75 @@
+{
+  "agent": "con_delivery",
+  "task": "P5 约束分路 3：消费地板 / 配给交付约束扫描（A/B/C 三路叠加）",
+  "engine_copy": "engine/china_macro_model_p5.py",
+  "spec_files": [
+    "../../P5_model_spec.md",
+    "../../P5_research_protocol.md",
+    "../../shared/p5_core_grids.md"
+  ],
+  "model_settings": {
+    "sCap": 0.0,
+    "trans_share": 1.0,
+    "ration_finance": true,
+    "T": 80,
+    "chi_endog": false,
+    "eta": 0.40,
+    "eta_theta": 0.0,
+    "gov_loss": 0.0,
+    "flight_tau": 0.0,
+    "flight_theta": 0.0,
+    "tax_capture_erosion": 0.0,
+    "theta_max": 1.0,
+    "dCap": 0.73,
+    "B_gov0": 0.685,
+    "land0": 0.036,
+    "phi_base": 0.15,
+    "Cmin": 0.30,
+    "stress_thresh": 0.50,
+    "soc_period": 10,
+    "early_window": 10
+  },
+  "grids": {
+    "gA_core": [0.10, 0.145, 0.30, 0.60, 1.00, 1.50],
+    "gA_C": [0.145, 0.30, 0.60, 1.00, 1.50],
+    "gA_rep": [0.145, 0.30, 0.60, 1.00],
+    "kappa": [0.0, 0.25, 0.50, 0.75, 1.00],
+    "tau_K": [0.0, 0.25, 0.50, 0.75, 1.00],
+    "tau_C": [0.0, 0.15, 0.50, 0.75, 1.00],
+    "theta": [0.0, 0.15, 0.50, 0.75, 1.00],
+    "mu_TM": [0.30, 0.50, 0.80],
+    "mu_TM_single_factor": [0.30, 0.40, 0.50, 0.60, 0.80],
+    "phi_max": [0.50, 0.65, 0.80, 1.00],
+    "resp": [0.25, 0.50, 0.75],
+    "transfer_design": ["existing", "universal"],
+    "univ_rate": [0.20, 0.30, 0.40, 0.50],
+    "transfer_leakage": [0.0, 0.10, 0.20, 0.30],
+    "coverage_omit": [0.0, 0.05, 0.10, 0.20]
+  },
+  "phases": {
+    "sf_mu": "单因子：mu_TM 扫描（各路锚点）",
+    "sf_phi": "单因子：phi_max 扫描",
+    "sf_resp": "单因子：resp 扫描",
+    "sf_leak": "单因子：transfer_leakage 扫描",
+    "sf_omit": "单因子：coverage_omit 扫描",
+    "sf_design": "existing 设计锚点",
+    "sf_univ": "单因子：universal × univ_rate",
+    "baseline": "默认交付参数（mu=.50, phi_max=.65, resp=.50, existing, leak=0, omit=0）全路由网格",
+    "repair": "强交付修复（mu=.80, phi_max=1.00, resp=.75, existing, leak=0, omit=0）",
+    "leakage": "漏损 × 覆盖遗漏压力组合（leak .10/.20/.30，omit .10/.20）",
+    "universal": "全民社会分红（universal × univ_rate .20/.30/.40/.50）"
+  },
+  "anchors": {
+    "A": {"financing_mode": "kappa", "gA": 0.30, "tau_K": 0.15, "theta": 0.0, "kappa": 0.75},
+    "B": {"financing_mode": "tax", "gA": 0.30, "tau_K": 0.75, "theta": 0.0, "kappa": 0.0},
+    "C": {"financing_mode": "equity", "gA": 0.30, "tau_K": 0.50, "theta": 0.50, "kappa": 0.0}
+  },
+  "binding_gate_order": ["omega", "econ", "debt", "social", "ledger", "none"],
+  "outputs": {
+    "constraint_grid": "outputs/constraint_grid.csv",
+    "frontier": "outputs/frontier.csv",
+    "failures": "outputs/failures.csv",
+    "figures": ["figs/minC_vs_params.png", "figs/repair_boundary.png", "figs/failure_gate_map.png", "figs/stress_leakage.png"],
+    "log": "logs/run.log"
+  }
+}

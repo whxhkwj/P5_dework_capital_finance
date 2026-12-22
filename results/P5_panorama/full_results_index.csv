@@ -1,0 +1,63 @@
+agent,file,rows,description
+main_1,agents/main_1/outputs/A_grid.csv,540,agent output
+main_1,agents/main_1/outputs/B_grid.csv,654,agent output
+main_1,agents/main_1/outputs/C_grid.csv,1106,agent output
+main_1,agents/main_1/outputs/failure_summary.csv,14,agent output
+main_1,agents/main_1/outputs/frontier_summary.csv,198,agent output
+main_2,agents/main_2/outputs/A_grid.csv,540,agent output
+main_2,agents/main_2/outputs/B_grid.csv,654,agent output
+main_2,agents/main_2/outputs/C_grid.csv,1098,agent output
+main_2,agents/main_2/outputs/failure_summary.csv,30,agent output
+main_2,agents/main_2/outputs/frontier_summary.csv,219,agent output
+main_3,agents/main_3/outputs/A_grid.csv,540,agent output
+main_3,agents/main_3/outputs/B_grid.csv,654,agent output
+main_3,agents/main_3/outputs/C_grid.csv,1098,agent output
+main_3,agents/main_3/outputs/failure_summary.csv,1455,agent output
+main_3,agents/main_3/outputs/frontier_summary.csv,111,agent output
+con_capexit,agents/con_capexit/outputs/constraint_grid.csv,900,agent output
+con_capexit,agents/con_capexit/outputs/failures.csv,695,agent output
+con_capexit,agents/con_capexit/outputs/frontier.csv,180,agent output
+con_capexit,agents/con_capexit/outputs/single_factor_scan.csv,51,agent output
+con_expropriation,agents/con_expropriation/outputs/constraint_grid.csv,1040,agent output
+con_expropriation,agents/con_expropriation/outputs/failures.csv,403,agent output
+con_expropriation,agents/con_expropriation/outputs/frontier.csv,65,agent output
+con_delivery,agents/con_delivery/outputs/constraint_grid.csv,2525,agent output
+con_delivery,agents/con_delivery/outputs/failures.csv,1798,agent output
+con_delivery,agents/con_delivery/outputs/frontier.csv,129,agent output
+con_fiscal,agents/con_fiscal/outputs/constraint_grid.csv,870,agent output
+con_fiscal,agents/con_fiscal/outputs/failures.csv,413,agent output
+con_fiscal,agents/con_fiscal/outputs/frontier.csv,61,agent output
+con_transition,agents/con_transition/outputs/failures.csv,39,agent output
+con_transition,agents/con_transition/outputs/frontier.csv,28,agent output
+con_transition,agents/con_transition/outputs/path_grid.csv,180,agent output
+con_transition,agents/con_transition/outputs/path_timeseries.csv,720,agent output
+con_legitimacy,agents/con_legitimacy/outputs/failures.csv,581,agent output
+con_legitimacy,agents/con_legitimacy/outputs/frontier.csv,140,agent output
+con_legitimacy,agents/con_legitimacy/outputs/legit_grid.csv,806,agent output
+main_1,agents/main_1/report.md,,report.md
+main_1,agents/main_1/params.json,,params.json
+main_1,agents/main_1/SHA256SUMS.txt,,SHA256SUMS.txt
+main_2,agents/main_2/report.md,,report.md
+main_2,agents/main_2/params.json,,params.json
+main_2,agents/main_2/SHA256SUMS.txt,,SHA256SUMS.txt
+main_3,agents/main_3/report.md,,report.md
+main_3,agents/main_3/params.json,,params.json
+main_3,agents/main_3/SHA256SUMS.txt,,SHA256SUMS.txt
+con_capexit,agents/con_capexit/report.md,,report.md
+con_capexit,agents/con_capexit/params.json,,params.json
+con_capexit,agents/con_capexit/SHA256SUMS.txt,,SHA256SUMS.txt
+con_expropriation,agents/con_expropriation/report.md,,report.md
+con_expropriation,agents/con_expropriation/params.json,,params.json
+con_expropriation,agents/con_expropriation/SHA256SUMS.txt,,SHA256SUMS.txt
+con_delivery,agents/con_delivery/report.md,,report.md
+con_delivery,agents/con_delivery/params.json,,params.json
+con_delivery,agents/con_delivery/SHA256SUMS.txt,,SHA256SUMS.txt
+con_fiscal,agents/con_fiscal/report.md,,report.md
+con_fiscal,agents/con_fiscal/params.json,,params.json
+con_fiscal,agents/con_fiscal/SHA256SUMS.txt,,SHA256SUMS.txt
+con_transition,agents/con_transition/report.md,,report.md
+con_transition,agents/con_transition/params.json,,params.json
+con_transition,agents/con_transition/SHA256SUMS.txt,,SHA256SUMS.txt
+con_legitimacy,agents/con_legitimacy/report.md,,report.md
+con_legitimacy,agents/con_legitimacy/params.json,,params.json
+con_legitimacy,agents/con_legitimacy/SHA256SUMS.txt,,SHA256SUMS.txt

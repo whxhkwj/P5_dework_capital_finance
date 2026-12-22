@@ -1,0 +1,130 @@
+{
+  "agent": "p2_delivery",
+  "phase": "P5 Phase2",
+  "hard_settings": {
+    "sCap": 0,
+    "ES": 0,
+    "EW": 0,
+    "trans_share": 1,
+    "T": 80,
+    "LS": 1.0,
+    "w": 1.0,
+    "Cmin": 0.3,
+    "dCap": 0.73,
+    "B_gov0": 0.685
+  },
+  "grids": {
+    "mu": [
+      0.3,
+      0.5,
+      0.8
+    ],
+    "phi": [
+      0.5,
+      0.65,
+      0.8
+    ],
+    "leak": [
+      0.0,
+      0.1,
+      0.2
+    ],
+    "omit": [
+      0.0,
+      0.05,
+      0.2
+    ],
+    "gA": [
+      0.1,
+      0.3,
+      0.6
+    ],
+    "fiscal_capacity": [
+      "low",
+      "mid",
+      "high"
+    ],
+    "routes": [
+      {
+        "route": "A",
+        "terminal": "NA",
+        "tau_K": 0.0,
+        "theta": 0.0
+      },
+      {
+        "route": "B",
+        "terminal": "T_tax",
+        "tau_K": 0.5,
+        "theta": 0.0
+      },
+      {
+        "route": "B",
+        "terminal": "T_tax",
+        "tau_K": 1.0,
+        "theta": 0.0
+      },
+      {
+        "route": "C",
+        "terminal": "T_equity",
+        "tau_K": 0.0,
+        "theta": 1.0
+      },
+      {
+        "route": "C",
+        "terminal": "T_mixed",
+        "tau_K": 0.5,
+        "theta": 0.5
+      }
+    ]
+  },
+  "fiscal_capacity": {
+    "low": {
+      "q_cap": 0.7,
+      "approp": 0.25
+    },
+    "mid": {
+      "q_cap": 0.85,
+      "approp": 0.5
+    },
+    "high": {
+      "q_cap": 1.0,
+      "approp": 0.75
+    }
+  },
+  "admin_alpha": {
+    "existing": 0.08,
+    "universal": 0.03,
+    "nit": 0.1,
+    "public_goods": 0.12,
+    "combo": 0.08
+  },
+  "pay_lag": {
+    "existing": 1,
+    "universal": 1,
+    "nit": 2,
+    "public_goods": 2,
+    "combo": 1
+  },
+  "design_notes": {
+    "existing": "P4 φ 规则：定向失业者，替代率 φ_t=min(φ,.15+.5u)。",
+    "universal": "全民 flat 分红，rate=univ_rate·w；bridge_on 时 10 年 phase-in 并可桥接借款。",
+    "nit": "负所得税：保证 G=φ·w， taper 对工资收入递减；自动稳定器。",
+    "public_goods": "实物/公共品 bundle=φ·w；μ 为实物转化效率，行政成本最高。",
+    "combo": "全民现金 .5w + 公共品 .3w；实物部分转化效率 ×0.9。"
+  },
+  "accounting": {
+    "Bnet": "法定权益账单",
+    "admin": "α_admin·Bnet",
+    "burden": "Bnet+admin",
+    "A_avail": "q_cap·A_engine + land + bridge net",
+    "Omega": "A_avail/burden",
+    "consumption": "wage + μ·(1−leak)·delivered/LS",
+    "ledger": "缺口由债务空间补足，超出部分记 ledger_gap（≤1e-8）"
+  },
+  "assumptions": [
+    "宏观路径（GDP/LD/w_real/A_engine）由 Phase1 冻结引擎在中性交付下生成，交付叠加层不改写就业/产出路径（诊断口径；交付→就业反馈固定）。",
+    "主网格摩擦取 ideal 上界：flight_tau/flight_theta/erosion/gov_loss=0；财政能力通过征管标量 q_cap 与行政成本作用，不沿用 Phase1 线性 flight 乘数。",
+    "governance_cost 列记行政成本/GDP；q_effective=A_engine/[(τ+θ(1−τ))·cap_inc]。"
+  ],
+  "sources": "v4/unified Params 默认值 + spec §2.4 情景档；无经验点估计。"
+}

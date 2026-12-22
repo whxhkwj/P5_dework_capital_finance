@@ -1,0 +1,12 @@
+[23:37:45] P5 con_capexit: build grid A/B/C x S0..S3
+[23:37:48] grid rows: 900
+[23:37:48] build single-factor scans
+[23:37:49] scan rows: 51
+[23:37:49] ledger_gap_max > 1e-8 rows: 0 (hard condition)
+[23:37:49] total rows: 951 | grid: 900 | failures: 695 | scan: 51
+[23:37:49]   S0_ideal: success=150/225 gate counts={'none': 150, 'omega': 60, 'econ': 15}
+[23:37:49]   S1_mild: success=25/225 gate counts={'omega': 198, 'none': 25, 'econ': 2}
+[23:37:49]   S2_strong: success=15/225 gate counts={'omega': 210, 'none': 15}
+[23:37:49]   S3_severe: success=15/225 gate counts={'omega': 210, 'none': 15}
+[23:38:00] engine copy synced to shared foundation (appr_t path fix); grid re-run: 900 rows, 695 failures, ledger_gap_max=0.0; results bit-identical to pre-sync run
+[23:38:00] figures: ideal_vs_real_frontier.png, tau_theta_frontier.png, failure_gate_map.png, single_factor_scan.png

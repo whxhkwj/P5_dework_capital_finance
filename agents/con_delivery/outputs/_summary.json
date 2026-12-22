@@ -1,0 +1,13 @@
+{
+  "total_runs": 2525,
+  "pass": 727,
+  "fail": 1798,
+  "gate_counts": {
+    "omega": 933,
+    "econ": 862,
+    "none": 727,
+    "debt": 3
+  },
+  "minC_global": 0.009188874932478084,
+  "omega_min_global": 0.0
+}

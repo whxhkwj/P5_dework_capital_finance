@@ -1,0 +1,14 @@
+2026-12-22 23:34:49,762 INFO === P5 con_expropriation grid scan start ===
+2026-12-22 23:34:49,767 INFO engine parity check: PASS
+2026-12-22 23:34:50,611 INFO scenario ideal     rows 245
+2026-12-22 23:34:51,466 INFO scenario mild      rows 245
+2026-12-22 23:34:52,315 INFO scenario moderate  rows 245
+2026-12-22 23:34:53,139 INFO scenario severe    rows 245
+2026-12-22 23:34:53,345 INFO total rows: 1040
+2026-12-22 23:34:53,346 INFO ledger_gap_max across grid = 0.000e+00
+2026-12-22 23:34:53,375 INFO written /home/user/p2_work/P5_work_20261222/agents/con_expropriation/outputs/constraint_grid.csv
+2026-12-22 23:34:53,388 INFO failures: 403 / 1040 -> /home/user/p2_work/P5_work_20261222/agents/con_expropriation/outputs/failures.csv
+2026-12-22 23:34:53,418 INFO written /home/user/p2_work/P5_work_20261222/agents/con_expropriation/outputs/frontier.csv
+2026-12-22 23:34:54,607 INFO figures written to /home/user/p2_work/P5_work_20261222/agents/con_expropriation/figs
+2026-12-22 23:34:54,614 INFO written /home/user/p2_work/P5_work_20261222/agents/con_expropriation/params.json
+2026-12-22 23:34:54,622 INFO === done in 4.9s ===

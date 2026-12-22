@@ -1,0 +1,6 @@
+# Execution environment (auto-generated for v4.4 clean-room rerun)
+Date: 2026-12-22T06:50:19+08:00
+Python 3.12.11
+NumPy 1.26.4
+Matplotlib 3.11.0
+OS: Linux-6.6.95.bck.4-rc6-amd64-x86_64-with-glibc2.35

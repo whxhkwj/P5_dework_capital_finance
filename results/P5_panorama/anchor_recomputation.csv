@@ -1,0 +1,10 @@
+anchor,phase2_success,Omega_min,minC,ledger_gap_max,A_end_over_GDP,theta_eff,params_json
+A_existing_kappa0.5_gA0.3_mu0.5,True,1.2266580353159309,0.307473469387755,0.0,0.5,0.0,"{""approp_rate"": 0.5, ""financing_mode"": ""kappa"", ""gA"": 0.3, ""mu_TM"": 0.5}"
+B_existing_tau0.5_gA0.3_mu0.5,True,1.1926781619041662,0.307473469387755,0.0,0.5,0.0,"{""financing_mode"": ""tax"", ""gA"": 0.3, ""mu_TM"": 0.5, ""tau_K"": 0.5}"
+C_existing_tau0.5_theta0.5_gA0.3_mu0.5,True,1.7890172428562494,0.307473469387755,0.0,0.75,0.5,"{""financing_mode"": ""equity"", ""gA"": 0.3, ""mu_TM"": 0.5, ""tau_K"": 0.5, ""theta"": 0.5}"
+B_corner_tau1_gA0.3_mu0.5,True,2.222936819563513,0.307473469387755,0.0,1.0,0.0,"{""financing_mode"": ""tax"", ""gA"": 0.3, ""mu_TM"": 0.5, ""tau_K"": 1.0}"
+C_corner_tau1_theta1_gA0.3_mu0.5,True,2.222936819563513,0.307473469387755,0.0,1.0,1.0,"{""financing_mode"": ""equity"", ""gA"": 0.3, ""mu_TM"": 0.5, ""tau_K"": 1.0, ""theta"": 1.0}"
+C_corner_tau0_theta1_gA0.3_mu0.5,True,2.5585887134951832,0.307473469387755,0.0,1.0,1.0,"{""financing_mode"": ""equity"", ""gA"": 0.3, ""mu_TM"": 0.5, ""tau_K"": 0.0, ""theta"": 1.0}"
+A_low_mu0.3_gA0.3,False,1.2266580353159309,0.1774734693877549,0.0,0.5,0.0,"{""approp_rate"": 0.5, ""financing_mode"": ""kappa"", ""gA"": 0.3, ""mu_TM"": 0.3}"
+C_capexit_S1_tau0.5_theta0.5_gA0.3,False,0.7580606524763871,0.307473469387755,0.0,0.32343749999999993,0.5,"{""eta_theta"": 0.1, ""financing_mode"": ""equity"", ""flight_tau"": 0.5, ""flight_theta"": 0.5, ""gA"": 0.3, ""mu_TM"": 0.5, ""tau_K"": 0.5, ""tax_capture_erosion"": 0.25, ""theta"": 0.5}"
+C_exprop_moderate_tau0.5_theta0.5_gA0.3,True,1.6551621487560695,0.307473469387755,0.0,0.71875,0.5,"{""eta_theta"": 0.2, ""financing_mode"": ""equity"", ""gA"": 0.3, ""gov_loss"": 0.25, ""mu_TM"": 0.5, ""tau_K"": 0.5, ""theta"": 0.5, ""theta_max"": 0.5}"

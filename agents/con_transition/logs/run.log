@@ -1,0 +1,10 @@
+2026-12-22 23:38:09,486 INFO grid size = 180 runs (routes A/B/C, speeds [1, 5, 10, 20, 30])
+2026-12-22 23:38:09,490 INFO [  1/180] A-kappa_path-gA0.145-mu0.5-yr1 success=True Omega_min=3.042 minC=0.307 debt_max=0.685 gate=none
+2026-12-22 23:38:09,585 INFO [ 30/180] A-kappa_fixed05-gA0.3-mu0.5-yr30 success=True Omega_min=1.197 minC=0.307 debt_max=0.685 gate=none
+2026-12-22 23:38:09,685 INFO [ 60/180] A-kappa_fixed05-gA1.0-mu0.5-yr30 success=True Omega_min=1.046 minC=0.307 debt_max=0.685 gate=none
+2026-12-22 23:38:09,789 INFO [ 90/180] B-tau1-gA0.3-mu0.8-yr30 success=True Omega_min=1.018 minC=0.503 debt_max=0.685 gate=none
+2026-12-22 23:38:09,895 INFO [120/180] B-tau1-gA1.0-mu0.8-yr30 success=False Omega_min=0.634 minC=0.503 debt_max=0.730 gate=omega
+2026-12-22 23:38:10,006 INFO [150/180] C-mixed-gA0.3-mu0.5-yr30 success=True Omega_min=1.196 minC=0.307 debt_max=0.685 gate=none
+2026-12-22 23:38:10,118 INFO [180/180] C-mixed-gA1.0-mu0.5-yr30 success=False Omega_min=0.703 minC=0.307 debt_max=0.730 gate=omega
+2026-12-22 23:38:10,140 INFO failures = 39 / 180
+2026-12-22 23:38:11,824 INFO DONE: 180 runs, 141 success, 39 fail, ledger_gap_max=1.11e-16

@@ -1,0 +1,20 @@
+[2026-12-22 23:39:19] === P5 con_fiscal constraint grid start ===
+[2026-12-22 23:39:19] [group] route_grid: A kappa / B tax / C equity @ baseline fiscal
+[2026-12-22 23:39:21] route_grid rows = 573
+[2026-12-22 23:39:21] [group] dCap x B_gov0 sweep
+[2026-12-22 23:39:22] dCap/B0 rows = 108
+[2026-12-22 23:39:22] [group] land0 x landDecay sweep
+[2026-12-22 23:39:22] land rows = 81
+[2026-12-22 23:39:22] [group] softRatio x hCap sweep
+[2026-12-22 23:39:22] soft/h rows = 81
+[2026-12-22 23:39:22] [group] named bundles tight/baseline/loose
+[2026-12-22 23:39:22] named rows = 27
+[2026-12-22 23:39:22] TOTAL rows = 870; ledger_gap_max over grid = 0.000e+00
+[2026-12-22 23:39:22] failures rows = 413
+[2026-12-22 23:39:22] frontier rows = 61
+[2026-12-22 23:39:22] success overall = 457/870
+[2026-12-22 23:39:22] binding gate counts: {'omega': 246, 'econ': 149, 'none': 457, 'debt': 18}
+[2026-12-22 23:39:22] debt_crash rows = 27; social_crash = 0
+[2026-12-22 23:39:22] elapsed = 3.0s
+[2026-12-22 23:39:22] === grid run complete ===
+[2026-12-22 23:39:30] resynced engine copy to shared root (appr_t path-aware ration_budget); parity PASS, ledger closure 0; figures regenerated

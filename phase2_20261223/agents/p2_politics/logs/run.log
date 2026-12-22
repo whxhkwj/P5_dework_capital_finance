@@ -1,0 +1,5 @@
+=== p2_politics run_grid start ===
+grid rows: 6480
+viable=144 phase2_success=254 failures=6336 max_ledger_gap=0.000e+00
+paths rows: 520
+=== done ===

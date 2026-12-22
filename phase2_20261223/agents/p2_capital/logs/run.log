@@ -1,0 +1,21 @@
+=== P5 Phase2 Agent1 endogenous capital model ===
+structural runs: 234; zoo rows (incl. route-A anchors): 240; failures recorded: 162
+ledger_gap_max over structural runs: 0.000e+00
+T_equity  τ=0.00 θ=1.00 K/Y=0.85 I/Y=0.06 Yidx=0.047 taxbase/Y=0.750 q=0.570 A/Y=0.570 Ωmin=1.432 minC=0.373 gate=capital_flow
+T_mixed   τ=0.25 θ=0.25 K/Y=2.97 I/Y=0.45 Yidx=1.000 taxbase/Y=1.000 q=0.930 A/Y=0.407 Ωmin=1.405 minC=0.483 gate=none
+T_mixed   τ=0.25 θ=0.50 K/Y=2.92 I/Y=0.42 Yidx=0.964 taxbase/Y=1.000 q=0.893 A/Y=0.558 Ωmin=1.480 minC=0.432 gate=none
+T_mixed   τ=0.25 θ=0.75 K/Y=1.76 I/Y=0.25 Yidx=0.287 taxbase/Y=0.962 q=0.819 A/Y=0.665 Ωmin=2.049 minC=0.486 gate=governance
+T_mixed   τ=0.25 θ=1.00 K/Y=0.85 I/Y=0.06 Yidx=0.047 taxbase/Y=0.750 q=0.606 A/Y=0.606 Ωmin=1.696 minC=0.329 gate=capital_flow
+T_mixed   τ=0.50 θ=0.25 K/Y=2.97 I/Y=0.45 Yidx=1.000 taxbase/Y=1.000 q=0.941 A/Y=0.588 Ωmin=2.309 minC=0.247 gate=consumption
+T_mixed   τ=0.50 θ=0.50 K/Y=2.24 I/Y=0.31 Yidx=0.516 taxbase/Y=0.977 q=0.897 A/Y=0.673 Ωmin=2.257 minC=0.276 gate=consumption
+T_mixed   τ=0.50 θ=0.75 K/Y=1.30 I/Y=0.18 Yidx=0.142 taxbase/Y=0.946 q=0.841 A/Y=0.736 Ωmin=2.503 minC=0.374 gate=none
+T_mixed   τ=0.50 θ=1.00 K/Y=0.85 I/Y=0.06 Yidx=0.047 taxbase/Y=0.750 q=0.641 A/Y=0.641 Ωmin=1.961 minC=0.285 gate=capital_flow
+T_mixed   τ=0.75 θ=0.25 K/Y=1.90 I/Y=0.27 Yidx=0.348 taxbase/Y=0.966 q=0.914 A/Y=0.743 Ωmin=3.158 minC=0.190 gate=consumption
+T_mixed   τ=0.75 θ=0.50 K/Y=1.36 I/Y=0.19 Yidx=0.157 taxbase/Y=0.948 q=0.888 A/Y=0.777 Ωmin=2.968 minC=0.286 gate=consumption
+T_mixed   τ=0.75 θ=0.75 K/Y=0.85 I/Y=0.06 Yidx=0.052 taxbase/Y=0.827 q=0.762 A/Y=0.715 Ωmin=2.626 minC=0.258 gate=consumption
+T_mixed   τ=0.75 θ=1.00 K/Y=0.85 I/Y=0.06 Yidx=0.047 taxbase/Y=0.750 q=0.677 A/Y=0.677 Ωmin=2.225 minC=0.240 gate=capital_flow
+T_tax     τ=1.00 θ=0.00 K/Y=0.85 I/Y=0.06 Yidx=0.047 taxbase/Y=0.750 q=0.713 A/Y=0.713 Ωmin=2.939 minC=0.150 gate=capital_flow
+T_mixed   τ=1.00 θ=0.25 K/Y=0.85 I/Y=0.06 Yidx=0.047 taxbase/Y=0.750 q=0.713 A/Y=0.713 Ωmin=2.827 minC=0.150 gate=capital_flow
+T_mixed   τ=1.00 θ=0.50 K/Y=0.85 I/Y=0.06 Yidx=0.047 taxbase/Y=0.750 q=0.713 A/Y=0.713 Ωmin=2.715 minC=0.150 gate=capital_flow
+T_mixed   τ=1.00 θ=0.75 K/Y=0.85 I/Y=0.06 Yidx=0.047 taxbase/Y=0.750 q=0.713 A/Y=0.713 Ωmin=2.602 minC=0.162 gate=capital_flow
+T_dual    τ=1.00 θ=1.00 K/Y=0.85 I/Y=0.06 Yidx=0.047 taxbase/Y=0.750 q=0.713 A/Y=0.713 Ωmin=2.490 minC=0.196 gate=capital_flow

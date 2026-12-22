@@ -1,0 +1,175 @@
+{
+  "agent": "p2_buyout",
+  "model": "buyout_v1",
+  "T_years": 35,
+  "accounting": "post-tax equity: tax_cap=τ·q·π; equity_div=θ·(1−τ)·q·π; q=q_admin·q_reloc·q_gov carries governance loss; no double claim",
+  "calibrations": {
+    "low": {
+      "delta": 0.04,
+      "alpha": 0.35,
+      "s0": 0.22,
+      "a_cap": 0.95,
+      "m": 0.3,
+      "rho": 2.0,
+      "gov_loss0": 0.0,
+      "gov_loss1": 0.0,
+      "g_admin": 0.02,
+      "g_loss_amort": 0.01,
+      "eff_pub": 1.0,
+      "crowd": 0.15,
+      "pub_share": 0.1,
+      "mu": 0.8,
+      "dCap": 0.9,
+      "B0": 0.5,
+      "rB": 0.04,
+      "psi": 0.05,
+      "b0": 0.5,
+      "rK_bench": 0.06,
+      "pi_base": 0.02,
+      "kappa_M": 1.5,
+      "infl_cap": 0.15,
+      "b_cred": 0.6
+    },
+    "base": {
+      "delta": 0.07,
+      "alpha": 0.35,
+      "s0": 0.2,
+      "a_cap": 0.85,
+      "m": 0.6,
+      "rho": 1.0,
+      "gov_loss0": 0.05,
+      "gov_loss1": 0.1,
+      "g_admin": 0.03,
+      "g_loss_amort": 0.02,
+      "eff_pub": 0.75,
+      "crowd": 0.0,
+      "pub_share": 0.07,
+      "mu": 0.5,
+      "dCap": 0.73,
+      "B0": 0.685,
+      "rB": 0.04,
+      "psi": 0.05,
+      "b0": 0.5,
+      "rK_bench": 0.06,
+      "pi_base": 0.02,
+      "kappa_M": 1.5,
+      "infl_cap": 0.15,
+      "b_cred": 0.6
+    },
+    "high": {
+      "delta": 0.1,
+      "alpha": 0.35,
+      "s0": 0.18,
+      "a_cap": 0.7,
+      "m": 0.8,
+      "rho": 0.5,
+      "gov_loss0": 0.1,
+      "gov_loss1": 0.2,
+      "g_admin": 0.04,
+      "g_loss_amort": 0.03,
+      "eff_pub": 0.5,
+      "crowd": -0.2,
+      "pub_share": 0.05,
+      "mu": 0.3,
+      "dCap": 0.6,
+      "B0": 0.685,
+      "rB": 0.04,
+      "psi": 0.05,
+      "b0": 0.5,
+      "rK_bench": 0.06,
+      "pi_base": 0.02,
+      "kappa_M": 1.5,
+      "infl_cap": 0.15,
+      "b_cred": 0.6
+    }
+  },
+  "order_split": {
+    "tax-first": {
+      "bond": 0.2,
+      "cash": 0.6,
+      "fund": 0.1,
+      "m": 0.1,
+      "tau_acc": 0.35,
+      "tau_buy": 0.2
+    },
+    "buyout-first": {
+      "bond": 0.45,
+      "cash": 0.1,
+      "fund": 0.3,
+      "m": 0.15,
+      "tau_acc": 0.0,
+      "tau_buy": null
+    },
+    "mixed": {
+      "bond": 0.3,
+      "cash": 0.3,
+      "fund": 0.2,
+      "m": 0.2,
+      "tau_acc": 0.2,
+      "tau_buy": 0.2
+    },
+    "expropriation": {
+      "bond": 0.0,
+      "cash": 0.0,
+      "fund": 0.0,
+      "m": 0.0,
+      "tau_acc": 0.0,
+      "tau_buy": null
+    }
+  },
+  "grid": {
+    "orders": [
+      "tax-first",
+      "buyout-first",
+      "mixed",
+      "expropriation"
+    ],
+    "horizons": [
+      1,
+      5,
+      10,
+      20,
+      30
+    ],
+    "premiums": [
+      0.0,
+      0.15,
+      0.3
+    ],
+    "theta_stars": [
+      0.5,
+      1.0
+    ],
+    "gA": [
+      0.1,
+      0.3,
+      0.6
+    ],
+    "calibrations": [
+      "low",
+      "base",
+      "high"
+    ],
+    "tau_posts": [
+      0.0,
+      0.15
+    ],
+    "terminals_steady": [
+      "T_tax",
+      "T_equity",
+      "T_mixed",
+      "T_dual"
+    ]
+  },
+  "constants": {
+    "Cmin": 0.3,
+    "K0": 3.0,
+    "Y0": 1.0,
+    "N": 1.0,
+    "LS": 1.0,
+    "w": 1.0,
+    "debt_trap_guard": 50.0,
+    "infl_cap": 0.15
+  },
+  "notes": "All friction parameters are scenario settings, not empirical estimates; calibration ranges follow spec §3.1. No tuning to force θ=1."
+}

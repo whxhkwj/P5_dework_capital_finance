@@ -1,0 +1,66 @@
+{
+  "agent": "con_transition",
+  "task": "transition path / timing (shock vs gradual 5/10/20/30y, T=80)",
+  "base_state": {
+    "sCap": 0.12,
+    "trans_share": 0.5,
+    "tau_K": 0.15,
+    "theta": 0.0
+  },
+  "endpoint": {
+    "sCap": 0.0,
+    "trans_share": 1.0,
+    "tau_K": 1.0,
+    "theta": 1.0
+  },
+  "gA_grid": [
+    0.145,
+    0.3,
+    0.6,
+    1.0
+  ],
+  "speeds": [
+    1,
+    5,
+    10,
+    20,
+    30
+  ],
+  "speed_label": {
+    "1": "shock(1y)",
+    "5": "gradual(5y)",
+    "10": "gradual(10y)",
+    "20": "gradual(20y)",
+    "30": "gradual(30y)"
+  },
+  "base_kw": {
+    "T": 80,
+    "chi_endog": false,
+    "ration_finance": true,
+    "transfer_design": "existing",
+    "univ_rate": 0.3,
+    "phi_max": 0.65,
+    "phi_base": 0.15,
+    "resp": 0.5,
+    "eta": 0.4,
+    "eta_theta": 0.0,
+    "gov_loss": 0.0,
+    "flight_tau": 0.0,
+    "flight_theta": 0.0,
+    "theta_max": 1.0,
+    "transfer_leakage": 0.0,
+    "coverage_omit": 0.0,
+    "dCap": 0.73,
+    "B_gov0": 0.685,
+    "land0": 0.036
+  },
+  "routes": {
+    "A": "kappa: sCap .12→0, trans_share .5→1, κ .5→1 / fixed 1 / fixed .5",
+    "B": "tax: sCap .12→0, trans_share .5→1, τ^K .15→1, θ=0",
+    "C": "equity: endpoints (τ1,θ0) / (θ1,τ15) / mixed(τ.15→.5,θ0→1)"
+  },
+  "grid_size": 180,
+  "n_success": 141,
+  "n_fail": 39,
+  "ledger_gap_max_overall": 1.1102230246251565e-16
+}

@@ -1,0 +1,10 @@
+model,gA_from,gA_to,pass_own
+M2,0.001,0.404,True
+M2,0.405,0.433,False
+M2,0.434,0.44,True
+M2,0.441,1.5,False
+M3,0.001,1.153,True
+M3,1.154,1.316,False
+M3,1.317,1.5,True
+M3b,0.001,1.5,True
+M4,0.001,1.5,True

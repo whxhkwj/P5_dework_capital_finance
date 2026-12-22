@@ -1,0 +1,33 @@
+=== v4 final clean-room 2026-12-21T11:00:44+08:00 ===
+Python 3.12.11
+--- before: shipped hashes ---
+9310c83c3970aece4b6d6ddca42b535599e64e2e3e4cb236965a6dd96b8b615e  outputs/p4_e3_kappa_surface.csv
+4261764289180fbced9726a4a0833fcae116ff4d1ee9f3e7c35683fe6a95685c  outputs/p4_muTM_sensitivity.csv
+296da0176e0421156bbfbd832002d926d30882b7e3ff7d81336e4d8bb20f8f5b  outputs/p4_muTM_passset.csv
+a8c46a98ec3e94e0256db31582a2741521bc72a20c7784348b5cb34e132e3af3  outputs/p4_L438_backsource.csv
+1f986910970276b823e22b544d3e2eee97b47ed25bc18bc47b2d82ba69c8e97c  outputs/p4_L523_accounting_gaps.csv
+--- run e3 baseline ---
+e3 rc=0
+9310c83c3970aece4b6d6ddca42b535599e64e2e3e4cb236965a6dd96b8b615e  outputs/p4_e3_kappa_surface.csv
+--- run L523 ---
+l523 rc=0
+same-base gross-net Y: 1.98 - 4.94 pp
+envelope: gross Ytot=0.5408 gross Y=0.5664 net Y(headline)=0.5122
+rows=4 written
+--- run L438 ---
+l438 rc=0
+gA=0.892 Omega_min=1.0021
+gA=0.900 Omega_min=1.0042
+rows=47 written
+--- run muTM (~50s) ---
+mu rc=0
+findfont: Generic family 'sans-serif' not found because none of the following families were found: Microsoft YaHei, SimHei
+findfont: Generic family 'sans-serif' not found because none of the following families were found: Microsoft YaHei, SimHei
+findfont: Generic family 'sans-serif' not found because none of the following families were found: Microsoft YaHei, SimHei
+findfont: Generic family 'sans-serif' not found because none of the following families were found: Microsoft YaHei, SimHei
+figure saved.
+--- after: regenerated hashes ---
+4261764289180fbced9726a4a0833fcae116ff4d1ee9f3e7c35683fe6a95685c  outputs/p4_muTM_sensitivity.csv
+296da0176e0421156bbfbd832002d926d30882b7e3ff7d81336e4d8bb20f8f5b  outputs/p4_muTM_passset.csv
+a8c46a98ec3e94e0256db31582a2741521bc72a20c7784348b5cb34e132e3af3  outputs/p4_L438_backsource.csv
+1f986910970276b823e22b544d3e2eee97b47ed25bc18bc47b2d82ba69c8e97c  outputs/p4_L523_accounting_gaps.csv

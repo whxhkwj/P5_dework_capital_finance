@@ -1,0 +1,38 @@
+{
+  "total": 1040,
+  "failures": 403,
+  "by_route": {
+    "A": 180,
+    "B": 300,
+    "C": 560
+  },
+  "fail_by_class": {
+    "fiscal_gap": 200,
+    "consumption_floor": 100,
+    "governance_loss": 63,
+    "expropriation_cap": 40
+  },
+  "fail_by_route_gate": {
+    "('A', 'econ')": 40,
+    "('A', 'omega')": 60,
+    "('B', 'econ')": 60,
+    "('B', 'omega')": 120,
+    "('C', 'omega')": 123
+  },
+  "success_by_scen_route": {
+    "('ideal', 'A')": 0.4444444444444444,
+    "('ideal', 'B')": 0.4,
+    "('ideal', 'C')": 0.84,
+    "('mild', 'A')": 0.4444444444444444,
+    "('mild', 'B')": 0.4,
+    "('mild', 'C')": 0.84,
+    "('moderate', 'A')": 0.4444444444444444,
+    "('moderate', 'B')": 0.4,
+    "('moderate', 'C')": 0.768,
+    "('sens', 'C')": 0.9333333333333333,
+    "('severe', 'A')": 0.4444444444444444,
+    "('severe', 'B')": 0.4,
+    "('severe', 'C')": 0.6
+  },
+  "gap_max": 0.0
+}

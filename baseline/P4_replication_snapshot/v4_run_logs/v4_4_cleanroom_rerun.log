@@ -1,0 +1,205 @@
+=== v4.4 clean-room rerun 2026-12-22T06:50:19+08:00 ===
+# Execution environment (auto-generated for v4.4 clean-room rerun)
+Date: 2026-12-22T06:50:19+08:00
+Python 3.12.11
+NumPy 1.26.4
+Matplotlib 3.11.0
+OS: Linux-6.6.95.bck.4-rc6-amd64-x86_64-with-glibc2.35
+--- shipped hashes (CSV) ---
+b92f87fcda3d28915d389ba5c5767d4ff9f375eadb9d8ebb738d3163973a0e2b  outputs/p4_e1_highga_finance.csv
+2900d23c8d6ee2dc553a062642ea8736911575df1db954e13151594b05ddc3fb  outputs/p4_e2_approp_star_finance.csv
+9310c83c3970aece4b6d6ddca42b535599e64e2e3e4cb236965a6dd96b8b615e  outputs/p4_e3_kappa_surface.csv
+ac6e2db6caf7bab8d253d518284be03ea30f8d9665d0991d79e2e5e4c4b89e74  outputs/p4_e4_sensitivity.csv
+a242ec716c6206316023614d28166072c46ff77e20280175a0ae5fc6ef187da5  outputs/p4_e6_bridge.csv
+c737ab5f90974d90e8ecf288691d568cf7588ed4653cdf041d5689cb5a5dbddd  outputs/p4_e7_highspeed_frontier.csv
+97965b6172062e814698209aae4be7b5178765ddd3de569c4b0db362fdf4afeb  outputs/p4_e8_alt_calibration.csv
+e3096e8adbafa81c9e59a803c9141018a33f09499b11603c170cc8c997a29a21  outputs/p4_e9_accounting_robustness.csv
+a8c46a98ec3e94e0256db31582a2741521bc72a20c7784348b5cb34e132e3af3  outputs/p4_L438_backsource.csv
+1f986910970276b823e22b544d3e2eee97b47ed25bc18bc47b2d82ba69c8e97c  outputs/p4_L523_accounting_gaps.csv
+296da0176e0421156bbfbd832002d926d30882b7e3ff7d81336e4d8bb20f8f5b  outputs/p4_muTM_passset.csv
+4261764289180fbced9726a4a0833fcae116ff4d1ee9f3e7c35683fe6a95685c  outputs/p4_muTM_sensitivity.csv
+6aefb4c52959a9631597ddbf716eac42655c906e8fda936199c757b2fc80aa52  outputs/p4_v44_diagnostics.csv
+9b8e693bc32ed1bbef93bb8b4f3933e4fbb323f9913df0a2ff2eb42c9acfe4dc  outputs/p4_zoo_ceiling.csv
+ddf9811f764efbda51264e28e273a31eb2e3d935e7f10525e163ea1212f8f19f  outputs/p4_zoo_gA_grid.csv
+629d541fcfa25db1f3c70acc2709c7cf1a274883b5305f574d698a008f05892e  outputs/p4_zoo_passset.csv
+--- shipped hashes (PNG) ---
+ae04689e0815b0343db047384e64c5692d86b64678fed82d690ca8039af107f0  figures/fig1_ceiling_bar.png
+68bc1b9c13c9e1bf5c2fb880d9405adfdc755c94557d3558739878cfaad267d2  figures/fig2_kappa_frontier.png
+6db0133b439215915389dc2f4df064c79b3815f90661e4acec3a81a5942f319f  figures/fig3_channel_tradeoff.png
+9451f880562c27346a9a4d2ad046af2d7afc3778d44b1003f21d46fe45c51bb9  figures/fig4_time_paths.png
+1d1cbf9eb2fe2f3839545602802ecd5a0629dc846e89790b1a265ca444622c2a  figures/fig5_sensitivity.png
+5c9d80fd52d62d861f2deb4f72d937a6a3e50190ba48f4df7d9cd6052bcb4491  figures/fig_muTM_sensitivity.png
+--- shipped hashes (PDF) ---
+6c3d701fa135803ef76bc9ecf59ff03b8cf1193a2cb19a3ae89645aed4421a26  figures/fig1_ceiling_bar.pdf
+7b243e857740a76e3d3510d536de286471f72b04da1147be913b22b8ef9c3006  figures/fig2_kappa_frontier.pdf
+157ad48f501a8779dae0bb1c4ba6738a6a18cf1577528738e54c8cc6aaaba04f  figures/fig3_channel_tradeoff.pdf
+12be3d21bf770c03caad3f2a7d9fe958e6ce9ec0d432ac643556cee49459541d  figures/fig4_time_paths.pdf
+60b4285e1aad85f9e7278d20de7d748fabd442184a78783c76397cf11c112a45  figures/fig5_sensitivity.pdf
+e0fce2254d56b9244d6cb686bbee7fb6f8f497e5e0de991f6967b3498d0abddb  figures/fig_muTM_sensitivity.pdf
+--- run chain ---
+>>> python3 china_macro_model_p4.py
+rc=0
+    china : outcome=    smooth minC=0.520 EP_end=0.818 (ES=0.120 EW=0.698) Urem=0.000 debtR=0.261 Hdebt=0.475 crash=none
+            Y_S=0.029 (占GDP 0.3%) effLoss_end=0.013 peak=0.036
+            chi_S: end=0.300 min=0.300 max=0.300
+            phase2: feasible=True material_crossover=t1 work_ration_share=1.000
+workfare* : outcome=    smooth minC=0.482 (workfare alone, SAME fiscal gate as china)
+fiscal closure max unfin = 1.11e-16
+
+DONE
+>>> python3 run_p4_model_zoo.py
+rc=0
+  M2      0.405 -    0.433  pass=False
+  M2      0.434 -    0.440  pass=True
+  M2      0.441 -    1.500  pass=False
+  M3      0.001 -    1.153  pass=True
+  M3      1.154 -    1.316  pass=False
+  M3      1.317 -    1.500  pass=True
+  M3b     0.001 -    1.500  pass=True
+  M4      0.001 -    1.500  pass=True
+>>> python3 run_p4_kappa_frontier.py
+rc=0
+gA=1.00: ts=0.00:0.832  ts=0.25:0.715  ts=0.50:0.598  ts=0.75:0.480  ts=1.00:0.364
+
+ENVELOPE over main grid gA<=1.0 (max kappa* per tau):
+  tau=0.00  0.5451
+  tau=0.25  0.5142
+  tau=0.50  0.4832
+  tau=0.75  0.4523
+  tau=1.00  0.4214
+>>> python3 run_p4_highspeed_frontier.py
+rc=0
+1.0 1.45 0.4213
+1.0 1.5 0.4154
+ENVELOPES (full grid gA<=1.50 | main grid gA<=1.0):
+tau=0.00  full 0.5755 at gA=1.225 | main 0.5451 at gA=1.000
+tau=0.25  full 0.5432 at gA=1.200 | main 0.5142 at gA=1.000
+tau=0.50  full 0.5122 at gA=1.200 | main 0.4832 at gA=1.000
+tau=0.75  full 0.4794 at gA=1.200 | main 0.4523 at gA=1.000
+tau=1.00  full 0.4465 at gA=1.200 | main 0.4214 at gA=1.000
+>>> python3 run_p4_sensitivity.py
+rc=0
+  gA=0.3   ts=0.0 0.8=0.4425(minC 0.7751) 0.85=0.4684(minC 0.8079) 0.95=0.5203(minC 0.8665)
+  gA=0.3   ts=0.5 0.8=0.4147(minC 0.5754) 0.85=0.4281(minC 0.5978) 0.95=0.4549(minC 0.6424)
+  gA=0.6   ts=0.0 0.8=0.4981(minC 0.7876) 0.85=0.5278(minC 0.8323) 0.95=0.5872(minC 0.8963)
+  gA=0.6   ts=0.5 0.8=0.4537(minC 0.5754) 0.85=0.4686(minC 0.5978) 0.95=0.4983(minC 0.6424)
+-- dCap
+  gA=0.145 ts=0.5 0.7=0.3491(minC 0.5799) 0.73=0.3491(minC 0.5799) 0.78=0.3491(minC 0.5799)
+  gA=0.3   ts=0.5 0.7=0.4281(minC 0.5978) 0.73=0.4281(minC 0.5978) 0.78=0.4281(minC 0.5978)
+  gA=0.6   ts=0.5 0.7=0.4686(minC 0.5978) 0.73=0.4686(minC 0.5978) 0.78=0.4686(minC 0.5978)
+>>> python3 run_p4_bridge.py
+rc=0
+{'gA': 0.8, 'bridge_add': 0.0, 'ok': True, 'omega_min': 1.0683, 'minC': 0.5978, 'bridge_peak': 0.0, 'bridge_peak_t': 0, 'bridge_peak_initgdp': 0.0, 'bridge_peak_curgdp': 0.0, 'bridge_stock_end': 0.0, 'bridge_interest_total': 0.0, 'gap_period_total_no_bridge': 0.0, 'gap_peak_no_bridge': 0.0, 'gap_peak_t': -1}
+{'gA': 0.8, 'bridge_add': 0.02, 'ok': True, 'omega_min': 1.0683, 'minC': 0.5978, 'bridge_peak': 0.0, 'bridge_peak_t': 0, 'bridge_peak_initgdp': 0.0, 'bridge_peak_curgdp': 0.0, 'bridge_stock_end': 0.0, 'bridge_interest_total': 0.0, 'gap_period_total_no_bridge': 0.0, 'gap_peak_no_bridge': 0.0, 'gap_peak_t': -1}
+{'gA': 0.96, 'bridge_add': 0.0, 'ok': True, 'omega_min': 1.0216, 'minC': 0.5978, 'bridge_peak': 0.0, 'bridge_peak_t': 0, 'bridge_peak_initgdp': 0.0, 'bridge_peak_curgdp': 0.0, 'bridge_stock_end': 0.0, 'bridge_interest_total': 0.0, 'gap_period_total_no_bridge': 0.0, 'gap_peak_no_bridge': 0.0, 'gap_peak_t': -1}
+{'gA': 0.96, 'bridge_add': 0.02, 'ok': True, 'omega_min': 1.0216, 'minC': 0.5978, 'bridge_peak': 0.0, 'bridge_peak_t': 0, 'bridge_peak_initgdp': 0.0, 'bridge_peak_curgdp': 0.0, 'bridge_stock_end': 0.0, 'bridge_interest_total': 0.0, 'gap_period_total_no_bridge': 0.0, 'gap_peak_no_bridge': 0.0, 'gap_peak_t': -1}
+{'gA': 1.0, 'bridge_add': 0.0, 'ok': True, 'omega_min': 1.0347, 'minC': 0.5978, 'bridge_peak': 0.0, 'bridge_peak_t': 0, 'bridge_peak_initgdp': 0.0, 'bridge_peak_curgdp': 0.0, 'bridge_stock_end': 0.0, 'bridge_interest_total': 0.0, 'gap_period_total_no_bridge': 0.0, 'gap_peak_no_bridge': 0.0, 'gap_peak_t': -1}
+{'gA': 1.0, 'bridge_add': 0.02, 'ok': True, 'omega_min': 1.0347, 'minC': 0.5978, 'bridge_peak': 0.0, 'bridge_peak_t': 0, 'bridge_peak_initgdp': 0.0, 'bridge_peak_curgdp': 0.0, 'bridge_stock_end': 0.0, 'bridge_interest_total': 0.0, 'gap_period_total_no_bridge': 0.0, 'gap_peak_no_bridge': 0.0, 'gap_peak_t': -1}
+{'gA': 1.2, 'bridge_add': 0.0, 'ok': False, 'omega_min': 0.9762, 'minC': 0.5978, 'bridge_peak': 0.0, 'bridge_peak_t': 0, 'bridge_peak_initgdp': 0.0, 'bridge_peak_curgdp': 0.0, 'bridge_stock_end': 0.0, 'bridge_interest_total': 0.0, 'gap_period_total_no_bridge': 0.0163, 'gap_peak_no_bridge': 0.0163, 'gap_peak_t': 5}
+{'gA': 1.2, 'bridge_add': 0.02, 'ok': True, 'omega_min': 1.0, 'minC': 0.5978, 'bridge_peak': 0.019, 'bridge_peak_t': 9, 'bridge_peak_initgdp': 0.019, 'bridge_peak_curgdp': 0.0039, 'bridge_stock_end': 0.0, 'bridge_interest_total': 0.00353, 'gap_period_total_no_bridge': 0.0163, 'gap_peak_no_bridge': 0.0163, 'gap_peak_t': 5}
+>>> python3 run_p4_alt_calibration.py
+rc=0
+{'calibration': 'Alt_B_limited_state', 'gA': 1.0, 'trans_share': 0.5, 'kappa_star': 0.5291, 'minC_at_star': 0.6325, 'omega_min': 1.0, 'debt_max': 0.5}
+{'calibration': 'Alt_B_limited_state', 'gA': 1.0, 'trans_share': 1.0, 'kappa_star': 0.4299, 'minC_at_star': 0.336, 'omega_min': 1.0, 'debt_max': 0.5}
+{'calibration': 'Alt_B_limited_state', 'gA': 1.2, 'trans_share': 0.0, 'kappa_star': 0.6636, 'minC_at_star': 0.91, 'omega_min': 1.0, 'debt_max': 0.5}
+{'calibration': 'Alt_B_limited_state', 'gA': 1.2, 'trans_share': 0.5, 'kappa_star': 0.5635, 'minC_at_star': 0.6325, 'omega_min': 1.0, 'debt_max': 0.5}
+{'calibration': 'Alt_B_limited_state', 'gA': 1.2, 'trans_share': 1.0, 'kappa_star': 0.4579, 'minC_at_star': 0.336, 'omega_min': 1.0, 'debt_max': 0.5}
+{'calibration': 'Alt_B_limited_state', 'gA': 1.5, 'trans_share': 0.0, 'kappa_star': 0.6333, 'minC_at_star': 0.91, 'omega_min': 1.0, 'debt_max': 0.5}
+{'calibration': 'Alt_B_limited_state', 'gA': 1.5, 'trans_share': 0.5, 'kappa_star': 0.5346, 'minC_at_star': 0.6325, 'omega_min': 1.0, 'debt_max': 0.5}
+{'calibration': 'Alt_B_limited_state', 'gA': 1.5, 'trans_share': 1.0, 'kappa_star': 0.4346, 'minC_at_star': 0.336, 'omega_min': 1.0, 'debt_max': 0.5}
+>>> python3 run_p4_highga.py
+rc=0
+er=1 rf=True  gA=0.400 crash     path       minC=0.598 sL10=0.097 om=1.10 cov=1.05 Bmax=0.69 p2=True
+er=1 rf=True  gA=0.500 crash     path       minC=0.598 sL10=0.000 om=1.09 cov=1.04 Bmax=0.69 p2=True
+--- approp* (ration_finance=True, Plan A success) ---
+gA=0.100 ts=0.00:0.3331 ts=0.25:0.3173 ts=0.50:0.3015 ts=0.75:0.2869 ts=1.00:0.2727
+gA=0.145 ts=0.00:0.3791 ts=0.25:0.3640 ts=0.50:0.3491 ts=0.75:0.3328 ts=1.00:0.3151
+gA=0.160 ts=0.00:0.3916 ts=0.25:0.3772 ts=0.50:0.3620 ts=0.75:0.3452 ts=1.00:0.3265
+gA=0.200 ts=0.00:0.4199 ts=0.25:0.4055 ts=0.50:0.3888 ts=0.75:0.3650 ts=1.00:0.3412
+gA=0.300 ts=0.00:0.4684 ts=0.25:0.4490 ts=0.50:0.4281 ts=0.75:0.4057 ts=1.00:0.3788
+>>> python3 run_p4_accounting_robustness.py
+rc=0
+gross_bill_Y           0.3689     0.4597     0.5301     0.5388
+net_bill_Ytot          0.3440     0.4172     0.4642     0.4697
+net_bill_Y             0.3491     0.4281     0.4830     0.4894
+envelope (18 speeds, tau=.50):
+  gross_bill_Ytot    0.5408
+  gross_bill_Y       0.5664
+  net_bill_Ytot      0.4891
+  net_bill_Y         0.5122
+>>> python3 run_p4_L438_backsource.py
+rc=0
+rounds to 1.002: gA=0.890 Omega_min=1.0015
+rounds to 1.002: gA=0.892 Omega_min=1.0021
+gA=0.880 Omega_min=1.0045
+gA=0.886 Omega_min=1.0005
+gA=0.890 Omega_min=1.0015
+gA=0.892 Omega_min=1.0021
+gA=0.900 Omega_min=1.0042
+rows=47 written
+>>> python3 run_p4_L523_accounting.py
+rc=0
+cross-base gross Ytot vs headline net Y: 1.44 - 2.77 pp
+same-base gross-net Ytot: 1.95 - 4.74 pp
+same-base gross-net Y: 1.98 - 4.94 pp
+envelope: gross Ytot=0.5408 gross Y=0.5664 net Y(headline)=0.5122
+rows=4 written
+>>> python3 run_p4_diagnostics.py
+rc=0
+e4_infeasible_corner resp 0.25 0.600 kappa*=- minC=0.2545 omega=3.8365 sLmin9=- false crash
+e4_infeasible_corner phi_max 0.5 0.145 kappa*=- minC=0.2985 omega=3.9737 sLmin9=- false crash
+e4_infeasible_corner phi_max 0.5 0.300 kappa*=- minC=0.2985 omega=3.3590 sLmin9=- false crash
+e4_infeasible_corner phi_max 0.5 0.600 kappa*=- minC=0.2985 omega=3.1243 sLmin9=- false crash
+fine_grid_kstar frontier 0.70 0.70 kappa*=0.4867 minC=0.5978 omega=1.0000 sLmin9=- true crash
+fine_grid_kstar frontier 0.80 0.80 kappa*=0.4681 minC=0.5978 omega=1.0000 sLmin9=- true crash
+m1_gate M1_ce 0.1487 0.1487 kappa*=- minC=0.7657 omega=1.3079 sLmin9=0.5000 true smooth
+m1_gate M1_ce 0.1488 0.1488 kappa*=- minC=0.7657 omega=1.3076 sLmin9=0.4999 true crash
+>>> python3 run_p4_muTM_sensitivity.py
+rc=0
+findfont: Generic family 'sans-serif' not found because none of the following families were found: Microsoft YaHei, SimHei
+findfont: Generic family 'sans-serif' not found because none of the following families were found: Microsoft YaHei, SimHei
+findfont: Generic family 'sans-serif' not found because none of the following families were found: Microsoft YaHei, SimHei
+findfont: Generic family 'sans-serif' not found because none of the following families were found: Microsoft YaHei, SimHei
+findfont: Generic family 'sans-serif' not found because none of the following families were found: Microsoft YaHei, SimHei
+findfont: Generic family 'sans-serif' not found because none of the following families were found: Microsoft YaHei, SimHei
+findfont: Generic family 'sans-serif' not found because none of the following families were found: Microsoft YaHei, SimHei
+figure saved.
+>>> python3 make_p4_figures.py
+rc=0
+saved fig1_ceiling_bar
+saved fig2_kappa_frontier
+saved fig3_channel_tradeoff
+saved fig4_time_paths
+saved fig5_sensitivity
+done
+=== regenerated CSV hashes ===
+b92f87fcda3d28915d389ba5c5767d4ff9f375eadb9d8ebb738d3163973a0e2b  outputs/p4_e1_highga_finance.csv
+2900d23c8d6ee2dc553a062642ea8736911575df1db954e13151594b05ddc3fb  outputs/p4_e2_approp_star_finance.csv
+9310c83c3970aece4b6d6ddca42b535599e64e2e3e4cb236965a6dd96b8b615e  outputs/p4_e3_kappa_surface.csv
+ac6e2db6caf7bab8d253d518284be03ea30f8d9665d0991d79e2e5e4c4b89e74  outputs/p4_e4_sensitivity.csv
+a242ec716c6206316023614d28166072c46ff77e20280175a0ae5fc6ef187da5  outputs/p4_e6_bridge.csv
+c737ab5f90974d90e8ecf288691d568cf7588ed4653cdf041d5689cb5a5dbddd  outputs/p4_e7_highspeed_frontier.csv
+97965b6172062e814698209aae4be7b5178765ddd3de569c4b0db362fdf4afeb  outputs/p4_e8_alt_calibration.csv
+e3096e8adbafa81c9e59a803c9141018a33f09499b11603c170cc8c997a29a21  outputs/p4_e9_accounting_robustness.csv
+a8c46a98ec3e94e0256db31582a2741521bc72a20c7784348b5cb34e132e3af3  outputs/p4_L438_backsource.csv
+1f986910970276b823e22b544d3e2eee97b47ed25bc18bc47b2d82ba69c8e97c  outputs/p4_L523_accounting_gaps.csv
+296da0176e0421156bbfbd832002d926d30882b7e3ff7d81336e4d8bb20f8f5b  outputs/p4_muTM_passset.csv
+4261764289180fbced9726a4a0833fcae116ff4d1ee9f3e7c35683fe6a95685c  outputs/p4_muTM_sensitivity.csv
+6aefb4c52959a9631597ddbf716eac42655c906e8fda936199c757b2fc80aa52  outputs/p4_v44_diagnostics.csv
+9b8e693bc32ed1bbef93bb8b4f3933e4fbb323f9913df0a2ff2eb42c9acfe4dc  outputs/p4_zoo_ceiling.csv
+ddf9811f764efbda51264e28e273a31eb2e3d935e7f10525e163ea1212f8f19f  outputs/p4_zoo_gA_grid.csv
+629d541fcfa25db1f3c70acc2709c7cf1a274883b5305f574d698a008f05892e  outputs/p4_zoo_passset.csv
+=== regenerated PNG hashes ===
+ae04689e0815b0343db047384e64c5692d86b64678fed82d690ca8039af107f0  figures/fig1_ceiling_bar.png
+68bc1b9c13c9e1bf5c2fb880d9405adfdc755c94557d3558739878cfaad267d2  figures/fig2_kappa_frontier.png
+6db0133b439215915389dc2f4df064c79b3815f90661e4acec3a81a5942f319f  figures/fig3_channel_tradeoff.png
+9451f880562c27346a9a4d2ad046af2d7afc3778d44b1003f21d46fe45c51bb9  figures/fig4_time_paths.png
+1d1cbf9eb2fe2f3839545602802ecd5a0629dc846e89790b1a265ca444622c2a  figures/fig5_sensitivity.png
+5c9d80fd52d62d861f2deb4f72d937a6a3e50190ba48f4df7d9cd6052bcb4491  figures/fig_muTM_sensitivity.png
+=== regenerated PDF hashes ===
+14cc528739034aa1bd6e954a3cad64144ba752f596be44480cd657c193f80b21  figures/fig1_ceiling_bar.pdf
+361c544b19b64098636212656d2ea22980af929ae1b386129b5ddc3d56f1d93c  figures/fig2_kappa_frontier.pdf
+5d7a4ff4e2e64e243ac4d306b612eb9a0686d93ed6ab72f35867bc0bacc009aa  figures/fig3_channel_tradeoff.pdf
+8bafaaa1247e1d45ae60122c98e0bf5fd5f02b3d931ed80364c03246a0adc1ca  figures/fig4_time_paths.pdf
+b910b9d623efe85c69cc557d7d1190eae233e8c42d67e3280aaa76d0f1743e85  figures/fig5_sensitivity.pdf
+5cc934f1532b976a3a62a97d0da13a9fe3b4707a24ac6af92feda163154c96ca  figures/fig_muTM_sensitivity.pdf

@@ -1,0 +1,4 @@
+variant,runs,success,success_rate
+mixed,20,17,0.85
+tau1_theta0,20,16,0.8
+theta1_tau15,20,16,0.8

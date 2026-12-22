@@ -1,0 +1,17 @@
+PARITY kappa sCap=.12 ts=.5: max_abs_diff=3.553e-15 phase2 p5=True p4=True
+DEWORK ES_max=0.0e+00 EW_max=0.0e+00 ledger_gap=0.00e+00
+{'mode': 'kappa', 'gA': 0.1, 'tau_K': 0.3, 'theta': 0.0, 'phase2_success': False, 'minC': 0.2836, 'omega_min': 1.6789, 'ledger_gap_max': 0.0, 'A_end': 104.346, 'GDP_end': 208.692, 'binding': 'econ'}
+{'mode': 'kappa', 'gA': 0.3, 'tau_K': 0.3, 'theta': 0.0, 'phase2_success': True, 'minC': 0.3075, 'omega_min': 1.2267, 'ledger_gap_max': 0.0, 'A_end': 21293245.2526, 'GDP_end': 42586490.5052, 'binding': 'none'}
+{'mode': 'kappa', 'gA': 0.6, 'tau_K': 0.3, 'theta': 0.0, 'phase2_success': True, 'minC': 0.3075, 'omega_min': 1.1231, 'ledger_gap_max': 0.0, 'A_end': 174317988333697.72, 'GDP_end': 348635976667395.44, 'binding': 'none'}
+{'mode': 'kappa', 'gA': 1.0, 'tau_K': 0.3, 'theta': 0.0, 'phase2_success': True, 'minC': 0.3075, 'omega_min': 1.0819, 'ledger_gap_max': 0.0, 'A_end': 5.919629100062182e+21, 'GDP_end': 1.1839258200124363e+22, 'binding': 'none'}
+{'mode': 'tax', 'gA': 0.1, 'tau_K': 0.5, 'theta': 0.0, 'phase2_success': False, 'minC': 0.2836, 'omega_min': 1.5871, 'ledger_gap_max': 0.0, 'A_end': 86.7276, 'GDP_end': 173.4553, 'binding': 'econ'}
+{'mode': 'tax', 'gA': 0.3, 'tau_K': 0.5, 'theta': 0.0, 'phase2_success': True, 'minC': 0.3075, 'omega_min': 1.1927, 'ledger_gap_max': 0.0, 'A_end': 17697976.1224, 'GDP_end': 35395952.2448, 'binding': 'none'}
+{'mode': 'tax', 'gA': 0.6, 'tau_K': 0.5, 'theta': 0.0, 'phase2_success': True, 'minC': 0.3075, 'omega_min': 1.1023, 'ledger_gap_max': 0.0, 'A_end': 144885176431938.78, 'GDP_end': 289770352863877.56, 'binding': 'none'}
+{'mode': 'tax', 'gA': 1.0, 'tau_K': 0.5, 'theta': 0.0, 'phase2_success': True, 'minC': 0.3075, 'omega_min': 1.0668, 'ledger_gap_max': 0.0, 'A_end': 4.920126228925458e+21, 'GDP_end': 9.840252457850916e+21, 'binding': 'none'}
+{'mode': 'equity', 'gA': 0.1, 'tau_K': 0.5, 'theta': 0.5, 'phase2_success': False, 'minC': 0.2836, 'omega_min': 2.3807, 'ledger_gap_max': 0.0, 'A_end': 130.0914, 'GDP_end': 173.4553, 'binding': 'econ'}
+{'mode': 'equity', 'gA': 0.3, 'tau_K': 0.5, 'theta': 0.5, 'phase2_success': True, 'minC': 0.3075, 'omega_min': 1.789, 'ledger_gap_max': 0.0, 'A_end': 26546964.1836, 'GDP_end': 35395952.2448, 'binding': 'none'}
+{'mode': 'equity', 'gA': 0.6, 'tau_K': 0.5, 'theta': 0.5, 'phase2_success': True, 'minC': 0.3075, 'omega_min': 1.6534, 'ledger_gap_max': 0.0, 'A_end': 217327764647908.2, 'GDP_end': 289770352863877.56, 'binding': 'none'}
+{'mode': 'equity', 'gA': 1.0, 'tau_K': 0.5, 'theta': 0.5, 'phase2_success': True, 'minC': 0.3075, 'omega_min': 1.6002, 'ledger_gap_max': 0.0, 'A_end': 7.380189343388187e+21, 'GDP_end': 9.840252457850916e+21, 'binding': 'none'}
+CORNER {'financing_mode': 'tax', 'tau_K': 1.0}: success=True minC=0.3075 Om=2.2229 ledger=0.00e+00 gdp_end=22250075.45
+CORNER {'financing_mode': 'equity', 'tau_K': 1.0, 'theta': 1.0}: success=True minC=0.3075 Om=2.2229 ledger=0.00e+00 gdp_end=22250075.45
+CORNER {'financing_mode': 'equity', 'tau_K': 0.0, 'theta': 1.0}: success=True minC=0.3075 Om=2.5586 ledger=0.00e+00 gdp_end=56156208.48

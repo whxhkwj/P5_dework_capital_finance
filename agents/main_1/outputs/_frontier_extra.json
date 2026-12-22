@@ -1,0 +1,369 @@
+{
+  "bisect": {
+    "0.1": {
+      "kappa_star": null,
+      "tau_star": null
+    },
+    "0.145": {
+      "kappa_star": 0.32871320843696594,
+      "tau_star": 0.34312698245048523
+    },
+    "0.3": {
+      "kappa_star": 0.39913061261177063,
+      "tau_star": 0.41419920325279236
+    },
+    "0.6": {
+      "kappa_star": 0.4389938414096832,
+      "tau_star": 0.45155176520347595
+    },
+    "1.0": {
+      "kappa_star": 0.45732495188713074,
+      "tau_star": 0.4676301181316376
+    },
+    "1.5": {
+      "kappa_star": 0.4536990821361542,
+      "tau_star": 0.47369465231895447
+    }
+  },
+  "c_bisect": {
+    "0.145": {
+      "min_claim": 0.37,
+      "min_tau": 0.1,
+      "min_theta": 0.3,
+      "tau_only": 0.4,
+      "theta_only": 0.5
+    },
+    "0.3": {
+      "min_claim": 0.44,
+      "min_tau": 0.2,
+      "min_theta": 0.3,
+      "tau_only": 0.5,
+      "theta_only": 0.5
+    },
+    "0.6": {
+      "min_claim": 0.49,
+      "min_tau": 0.4,
+      "min_theta": 0.15,
+      "tau_only": 0.5,
+      "theta_only": 0.5
+    },
+    "1.0": {
+      "min_claim": 0.49,
+      "min_tau": 0.4,
+      "min_theta": 0.15,
+      "tau_only": 0.5,
+      "theta_only": 0.5
+    },
+    "1.5": {
+      "min_claim": 0.49,
+      "min_tau": 0.4,
+      "min_theta": 0.15,
+      "tau_only": 0.5,
+      "theta_only": 0.5
+    }
+  },
+  "corners": [
+    {
+      "route": "C",
+      "gA": 0.3,
+      "tau_K": 1.0,
+      "theta": 1.0,
+      "phase2_success": "True",
+      "Omega_min": 2.222936819563513,
+      "minC": 0.307473469387755,
+      "A_end_over_GDP": 1.0,
+      "B_end_over_GDP": 3.10384647506563e-08,
+      "binding_gate": "none"
+    },
+    {
+      "route": "C",
+      "gA": 0.3,
+      "tau_K": 1.0,
+      "theta": 0.0,
+      "phase2_success": "True",
+      "Omega_min": 2.222936819563513,
+      "minC": 0.307473469387755,
+      "A_end_over_GDP": 1.0,
+      "B_end_over_GDP": 3.10384647506563e-08,
+      "binding_gate": "none"
+    },
+    {
+      "route": "C",
+      "gA": 0.3,
+      "tau_K": 0.0,
+      "theta": 1.0,
+      "phase2_success": "True",
+      "Omega_min": 2.5585887134951832,
+      "minC": 0.307473469387755,
+      "A_end_over_GDP": 1.0,
+      "B_end_over_GDP": 1.2297984520075752e-08,
+      "binding_gate": "none"
+    },
+    {
+      "route": "C",
+      "gA": 0.3,
+      "tau_K": 0.15,
+      "theta": 1.0,
+      "phase2_success": "True",
+      "Omega_min": 2.505445601281735,
+      "minC": 0.307473469387755,
+      "A_end_over_GDP": 1.0,
+      "B_end_over_GDP": 1.4120313231814113e-08,
+      "binding_gate": "none"
+    },
+    {
+      "route": "C",
+      "gA": 0.3,
+      "tau_K": 0.0,
+      "theta": 0.0,
+      "phase2_success": "False",
+      "Omega_min": 0.0,
+      "minC": 0.03309189617761788,
+      "A_end_over_GDP": 0.0,
+      "B_end_over_GDP": 7.197959969443877e-07,
+      "binding_gate": "omega"
+    },
+    {
+      "route": "C",
+      "gA": 1.0,
+      "tau_K": 1.0,
+      "theta": 1.0,
+      "phase2_success": "True",
+      "Omega_min": 2.059663036730365,
+      "minC": 0.307473469387755,
+      "A_end_over_GDP": 1.0,
+      "B_end_over_GDP": 1.1141877613717764e-22,
+      "binding_gate": "none"
+    },
+    {
+      "route": "C",
+      "gA": 1.0,
+      "tau_K": 1.0,
+      "theta": 0.0,
+      "phase2_success": "True",
+      "Omega_min": 2.059663036730365,
+      "minC": 0.307473469387755,
+      "A_end_over_GDP": 1.0,
+      "B_end_over_GDP": 1.1141877613717764e-22,
+      "binding_gate": "none"
+    },
+    {
+      "route": "C",
+      "gA": 1.0,
+      "tau_K": 0.0,
+      "theta": 1.0,
+      "phase2_success": "True",
+      "Omega_min": 2.209697657695732,
+      "minC": 0.307473469387755,
+      "A_end_over_GDP": 1.0,
+      "B_end_over_GDP": 4.4146074723358306e-23,
+      "binding_gate": "none"
+    },
+    {
+      "route": "C",
+      "gA": 1.0,
+      "tau_K": 0.15,
+      "theta": 1.0,
+      "phase2_success": "True",
+      "Omega_min": 2.1866290033998808,
+      "minC": 0.307473469387755,
+      "A_end_over_GDP": 1.0,
+      "B_end_over_GDP": 5.068768805419275e-23,
+      "binding_gate": "none"
+    },
+    {
+      "route": "C",
+      "gA": 1.0,
+      "tau_K": 0.0,
+      "theta": 0.0,
+      "phase2_success": "False",
+      "Omega_min": 0.0,
+      "minC": 0.13141934852569165,
+      "A_end_over_GDP": 0.0,
+      "B_end_over_GDP": 3.0040844560407844e-21,
+      "binding_gate": "omega"
+    }
+  ],
+  "b_tau1": [
+    {
+      "gA": 0.1,
+      "phi_max": 0.5,
+      "phase2_success": "False",
+      "Omega_min": 3.4821895589621126,
+      "minC": 0.23247346938775493,
+      "A_end_over_GDP": 1.0,
+      "B_end_over_GDP": 0.006338802075178312,
+      "binding_gate": "econ"
+    },
+    {
+      "gA": 0.1,
+      "phi_max": 0.65,
+      "phase2_success": "False",
+      "Omega_min": 2.756715919066798,
+      "minC": 0.28358525442094584,
+      "A_end_over_GDP": 1.0,
+      "B_end_over_GDP": 0.006338802066577238,
+      "binding_gate": "econ"
+    },
+    {
+      "gA": 0.1,
+      "phi_max": 0.8,
+      "phase2_success": "False",
+      "Omega_min": 2.756715919066798,
+      "minC": 0.28358525442094584,
+      "A_end_over_GDP": 1.0,
+      "B_end_over_GDP": 0.006338802066577238,
+      "binding_gate": "econ"
+    },
+    {
+      "gA": 0.145,
+      "phi_max": 0.5,
+      "phase2_success": "False",
+      "Omega_min": 3.230945173991955,
+      "minC": 0.23247346938775493,
+      "A_end_over_GDP": 1.0,
+      "B_end_over_GDP": 0.0003858428214650264,
+      "binding_gate": "econ"
+    },
+    {
+      "gA": 0.145,
+      "phi_max": 0.65,
+      "phase2_success": "True",
+      "Omega_min": 2.5170709934221374,
+      "minC": 0.30742421407089665,
+      "A_end_over_GDP": 1.0,
+      "B_end_over_GDP": 0.0003858428214363004,
+      "binding_gate": "none"
+    },
+    {
+      "gA": 0.145,
+      "phi_max": 0.8,
+      "phase2_success": "True",
+      "Omega_min": 2.5170709934221374,
+      "minC": 0.30742421407089665,
+      "A_end_over_GDP": 1.0,
+      "B_end_over_GDP": 0.0003858428214363004,
+      "binding_gate": "none"
+    },
+    {
+      "gA": 0.3,
+      "phi_max": 0.5,
+      "phase2_success": "False",
+      "Omega_min": 2.8460732795980537,
+      "minC": 0.23247346938775496,
+      "A_end_over_GDP": 1.0,
+      "B_end_over_GDP": 3.10384647506563e-08,
+      "binding_gate": "econ"
+    },
+    {
+      "gA": 0.3,
+      "phi_max": 0.65,
+      "phase2_success": "True",
+      "Omega_min": 2.222936819563513,
+      "minC": 0.307473469387755,
+      "A_end_over_GDP": 1.0,
+      "B_end_over_GDP": 3.10384647506563e-08,
+      "binding_gate": "none"
+    },
+    {
+      "gA": 0.3,
+      "phi_max": 0.8,
+      "phase2_success": "True",
+      "Omega_min": 2.222936819563513,
+      "minC": 0.307473469387755,
+      "A_end_over_GDP": 1.0,
+      "B_end_over_GDP": 3.10384647506563e-08,
+      "binding_gate": "none"
+    },
+    {
+      "gA": 0.6,
+      "phi_max": 0.5,
+      "phase2_success": "False",
+      "Omega_min": 2.6053003953991247,
+      "minC": 0.23247346938775493,
+      "A_end_over_GDP": 1.0,
+      "B_end_over_GDP": 3.787018268292585e-15,
+      "binding_gate": "econ"
+    },
+    {
+      "gA": 0.6,
+      "phi_max": 0.65,
+      "phase2_success": "True",
+      "Omega_min": 2.103308753712926,
+      "minC": 0.30747346938775494,
+      "A_end_over_GDP": 1.0,
+      "B_end_over_GDP": 3.787018268292585e-15,
+      "binding_gate": "none"
+    },
+    {
+      "gA": 0.6,
+      "phi_max": 0.8,
+      "phase2_success": "True",
+      "Omega_min": 2.103308753712926,
+      "minC": 0.30747346938775494,
+      "A_end_over_GDP": 1.0,
+      "B_end_over_GDP": 3.787018268292585e-15,
+      "binding_gate": "none"
+    },
+    {
+      "gA": 1.0,
+      "phi_max": 0.5,
+      "phase2_success": "False",
+      "Omega_min": 2.5125714174241915,
+      "minC": 0.23247346938775498,
+      "A_end_over_GDP": 1.0,
+      "B_end_over_GDP": 1.1141877613717764e-22,
+      "binding_gate": "econ"
+    },
+    {
+      "gA": 1.0,
+      "phi_max": 0.65,
+      "phase2_success": "True",
+      "Omega_min": 2.059663036730365,
+      "minC": 0.307473469387755,
+      "A_end_over_GDP": 1.0,
+      "B_end_over_GDP": 1.1141877613717764e-22,
+      "binding_gate": "none"
+    },
+    {
+      "gA": 1.0,
+      "phi_max": 0.8,
+      "phase2_success": "True",
+      "Omega_min": 2.059663036730365,
+      "minC": 0.307473469387755,
+      "A_end_over_GDP": 1.0,
+      "B_end_over_GDP": 1.1141877613717764e-22,
+      "binding_gate": "none"
+    },
+    {
+      "gA": 1.5,
+      "phi_max": 0.5,
+      "phase2_success": "False",
+      "Omega_min": 2.4551460305476316,
+      "minC": 0.23247346938775498,
+      "A_end_over_GDP": 1.0,
+      "B_end_over_GDP": 2.9528990636875836e-30,
+      "binding_gate": "econ"
+    },
+    {
+      "gA": 1.5,
+      "phi_max": 0.65,
+      "phase2_success": "True",
+      "Omega_min": 2.055139406282998,
+      "minC": 0.307473469387755,
+      "A_end_over_GDP": 1.0,
+      "B_end_over_GDP": 2.9528990636875836e-30,
+      "binding_gate": "none"
+    },
+    {
+      "gA": 1.5,
+      "phi_max": 0.8,
+      "phase2_success": "True",
+      "Omega_min": 2.055139406282998,
+      "minC": 0.307473469387755,
+      "A_end_over_GDP": 1.0,
+      "B_end_over_GDP": 2.9528990636875836e-30,
+      "binding_gate": "none"
+    }
+  ]
+}

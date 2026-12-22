@@ -1,0 +1,8 @@
+# P5 foundation hashes (2026-12-22; updated after kappa path fix)
+0079aaa4ae7339f80e473c64407f1bca7b0d10d652b3b562155d516fcabb5524  /home/user/p2_work/P5_work_20261222/P5_model_spec.md
+7c58d07ec1723739c26069c10bc389fdb8f96899f853525af42e133708200655  /home/user/p2_work/P5_work_20261222/P5_research_protocol.md
+b3acf68d193d8e98a78fcc8fe005b830d767542342045a1c1998bc76f0833951  /home/user/p2_work/P5_work_20261222/engine/china_macro_model_p5.py
+9c8ba8ba8ad49c06ce5644942a6c46dc3e1559213439cb431e8266d6376128cd  /home/user/p2_work/P5_work_20261222/baseline/P4_hash_lock.txt
+17b4c8b0da0e522d879b6ecbb9b27f8911915e013d46797108a8789e9f2d76f4  /home/user/p2_work/P5_work_20261222/scripts/validate_p5_engine.py
+c786cf820a0ab8b504ace7183be4ea202a93849c10634f0e31a988c3f32f94c9  /home/user/p2_work/P5_work_20261222/logs/p5_engine_validation.txt
+4c78ceac258688ad67ffe46ea0a31901907ea7c10e9a08bb9d4ab09804673aff  /home/user/p2_work/P5_work_20261222/shared/p5_smoke_grid.csv

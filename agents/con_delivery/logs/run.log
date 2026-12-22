@@ -1,0 +1,8 @@
+2026-12-22 23:35:18,908 [INFO] === Phase 1: single-factor sweeps on anchors ===
+2026-12-22 23:35:19,160 [INFO] === Phase 2: baseline full route grid ===
+2026-12-22 23:35:21,159 [INFO] === Phase 3: repair (strong delivery) ===
+2026-12-22 23:35:21,805 [INFO] === Phase 4: leakage + coverage-omit stress ===
+2026-12-22 23:35:25,533 [INFO] === Phase 5: universal social dividend ===
+2026-12-22 23:35:27,987 [INFO] runs=2525  ledger_gap_max=0.000e+00  elapsed=9.1s
+2026-12-22 23:35:28,122 [INFO] frontier rows=129  failures=1798 / total=2525
+2026-12-22 23:35:28,123 [INFO] summary={"total_runs": 2525, "pass": 727, "fail": 1798, "gate_counts": {"omega": 933, "econ": 862, "none": 727, "debt": 3}, "minC_global": 0.009188874932478084, "omega_min_global": 0.0}

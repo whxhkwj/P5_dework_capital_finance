@@ -1,0 +1,112 @@
+agent,route,design,gA,mu_TM,kappa_star,tau_star,theta_star,pass_n,total_n,Omega_min,minC,A_end_over_GDP,B_end_over_GDP,note
+main_3,A,existing,0.1,0.3,nan,nan,nan,0,15,nan,nan,nan,nan,no feasible point on grid
+main_3,A,existing,0.1,0.5,nan,nan,nan,0,15,nan,nan,nan,nan,no feasible point on grid
+main_3,A,existing,0.1,0.8,0.25,nan,nan,10,15,1.1018062689399477,0.382473469387755,0.25,0.0028890734944277156,
+main_3,A,existing,0.145,0.3,nan,nan,nan,0,15,nan,nan,nan,nan,no feasible point on grid
+main_3,A,existing,0.145,0.5,0.5,nan,nan,6,15,1.5210828819363915,0.30742421407089665,0.5,0.00017553128161122342,
+main_3,A,existing,0.145,0.8,0.5,nan,nan,9,15,1.9628176312413976,0.38247346938775495,0.5,0.0001758607162337662,
+main_3,A,existing,0.3,0.3,nan,nan,nan,0,15,nan,nan,nan,nan,no feasible point on grid
+main_3,A,existing,0.3,0.5,0.5,nan,nan,6,15,1.2527228006408677,0.307473469387755,0.5,1.4120313231814113e-08,
+main_3,A,existing,0.3,0.8,0.5,nan,nan,9,15,1.628539640833128,0.382473469387755,0.5,1.4147605988320564e-08,
+main_3,A,existing,0.6,0.3,nan,nan,nan,0,15,nan,nan,nan,nan,no feasible point on grid
+main_3,A,existing,0.6,0.5,0.5,nan,nan,6,15,1.1389682187525205,0.30747346938775494,0.5,1.7228263250927337e-15,
+main_3,A,existing,0.6,0.8,0.5,nan,nan,9,15,1.4806586843782767,0.382473469387755,0.5,1.7263459358731673e-15,
+main_3,A,existing,1.0,0.3,nan,nan,nan,0,15,nan,nan,nan,nan,no feasible point on grid
+main_3,A,existing,1.0,0.5,0.5,nan,nan,6,15,1.0933145016999404,0.307473469387755,0.5,5.068768805419275e-23,
+main_3,A,existing,1.0,0.8,0.5,nan,nan,9,15,1.4213088522099229,0.382473469387755,0.5,5.0767553515633564e-23,
+main_3,A,existing,1.5,0.3,nan,nan,nan,0,15,nan,nan,nan,nan,no feasible point on grid
+main_3,A,existing,1.5,0.5,0.5,nan,nan,6,15,1.1020520207779583,0.307473469387755,0.5,1.3433608928842926e-30,
+main_3,A,existing,1.5,0.8,0.5,nan,nan,9,15,1.3879117184534016,0.382473469387755,0.5,1.3442621413401971e-30,
+main_3,A,universal,0.1,0.3,nan,nan,nan,0,15,nan,nan,nan,nan,no feasible point on grid
+main_3,A,universal,0.1,0.5,nan,nan,nan,0,15,nan,nan,nan,nan,no feasible point on grid
+main_3,A,universal,0.1,0.8,0.5,nan,nan,3,15,1.287604243988672,0.30247346938775493,0.5,0.0036055763769357236,
+main_3,A,universal,0.145,0.3,nan,nan,nan,0,15,nan,nan,nan,nan,no feasible point on grid
+main_3,A,universal,0.145,0.5,nan,nan,nan,0,15,nan,nan,nan,nan,no feasible point on grid
+main_3,A,universal,0.145,0.8,0.5,nan,nan,3,15,1.2877048070263655,0.30247346938775505,0.5,0.0002158820154608497,
+main_3,A,universal,0.3,0.3,nan,nan,nan,0,15,nan,nan,nan,nan,no feasible point on grid
+main_3,A,universal,0.3,0.5,nan,nan,nan,0,15,nan,nan,nan,nan,no feasible point on grid
+main_3,A,universal,0.3,0.8,0.5,nan,nan,3,15,1.2880514946406836,0.30247346938775505,0.5,1.6750375040995993e-08,
+main_3,A,universal,0.6,0.3,nan,nan,nan,0,15,nan,nan,nan,nan,no feasible point on grid
+main_3,A,universal,0.6,0.5,nan,nan,nan,0,15,nan,nan,nan,nan,no feasible point on grid
+main_3,A,universal,0.6,0.8,0.5,nan,nan,3,15,1.2887234638113476,0.302473469387755,0.5,1.973400933328409e-15,
+main_3,A,universal,1.0,0.3,nan,nan,nan,0,15,nan,nan,nan,nan,no feasible point on grid
+main_3,A,universal,1.0,0.5,nan,nan,nan,0,15,nan,nan,nan,nan,no feasible point on grid
+main_3,A,universal,1.0,0.8,0.5,nan,nan,3,15,1.2896206188349708,0.302473469387755,0.5,5.66809135265234e-23,
+main_3,A,universal,1.5,0.3,nan,nan,nan,0,15,nan,nan,nan,nan,no feasible point on grid
+main_3,A,universal,1.5,0.5,nan,nan,nan,0,15,nan,nan,nan,nan,no feasible point on grid
+main_3,A,universal,1.5,0.8,0.5,nan,nan,3,15,1.2907431225194814,0.30247346938775505,0.5,1.4846624613117427e-30,
+main_3,B,existing,0.1,0.3,nan,nan,nan,0,33,nan,nan,nan,nan,no feasible point on grid
+main_3,B,existing,0.1,0.5,nan,nan,nan,0,33,nan,nan,nan,nan,no feasible point on grid
+main_3,B,existing,0.1,0.8,nan,0.3,nan,24,33,1.2074016650174395,0.382473469387755,0.3,0.0033179827732239286,
+main_3,B,existing,0.145,0.3,nan,nan,nan,0,33,nan,nan,nan,nan,no feasible point on grid
+main_3,B,existing,0.145,0.5,nan,0.4,nan,14,33,1.1511015373147808,0.30742421407089665,0.4,0.0002211086246923537,
+main_3,B,existing,0.145,0.8,nan,0.3,nan,22,33,1.0956296253037234,0.38247346938775495,0.3,0.00020196884159433317,
+main_3,B,existing,0.3,0.3,nan,nan,nan,0,33,nan,nan,nan,nan,no feasible point on grid
+main_3,B,existing,0.3,0.5,nan,0.5,nan,12,33,1.1926781619041662,0.307473469387755,0.5,1.95109366678195e-08,
+main_3,B,existing,0.3,0.8,nan,0.4,nan,19,33,1.2263952824813462,0.382473469387755,0.4,1.782108393474439e-08,
+main_3,B,existing,0.6,0.3,nan,nan,nan,0,33,nan,nan,nan,nan,no feasible point on grid
+main_3,B,existing,0.6,0.5,nan,0.5,nan,12,33,1.1022762822310181,0.30747346938775494,0.5,2.3805389276210815e-15,
+main_3,B,existing,0.6,0.8,nan,0.4,nan,19,33,1.0962982393972058,0.382473469387755,0.4,2.1745980096560967e-15,
+main_3,B,existing,1.0,0.3,nan,nan,nan,0,33,nan,nan,nan,nan,no feasible point on grid
+main_3,B,existing,1.0,0.5,nan,0.5,nan,12,33,1.0667907744252287,0.307473469387755,0.5,7.00384088672577e-23,
+main_3,B,existing,1.0,0.8,nan,0.4,nan,19,33,1.0442443138856763,0.382473469387755,0.4,6.394953556881835e-23,
+main_3,B,existing,1.5,0.3,nan,nan,nan,0,33,nan,nan,nan,nan,no feasible point on grid
+main_3,B,existing,1.5,0.5,nan,0.5,nan,12,33,1.0541223377942837,0.307473469387755,0.5,1.8562073569329395e-30,
+main_3,B,existing,1.5,0.8,nan,0.4,nan,19,33,1.0125641803507102,0.382473469387755,0.39999999999999997,1.693304752118466e-30,
+main_3,B,universal,0.1,0.3,nan,nan,nan,0,5,nan,nan,nan,nan,no feasible point on grid
+main_3,B,universal,0.1,0.5,nan,nan,nan,0,5,nan,nan,nan,nan,no feasible point on grid
+main_3,B,universal,0.1,0.8,nan,nan,nan,0,5,nan,nan,nan,nan,no feasible point on grid
+main_3,B,universal,0.3,0.3,nan,nan,nan,0,5,nan,nan,nan,nan,no feasible point on grid
+main_3,B,universal,0.3,0.5,nan,nan,nan,0,5,nan,nan,nan,nan,no feasible point on grid
+main_3,B,universal,0.3,0.8,nan,nan,nan,0,5,nan,nan,nan,nan,no feasible point on grid
+main_3,B,universal,0.6,0.3,nan,nan,nan,0,5,nan,nan,nan,nan,no feasible point on grid
+main_3,B,universal,0.6,0.5,nan,nan,nan,0,5,nan,nan,nan,nan,no feasible point on grid
+main_3,B,universal,0.6,0.8,nan,nan,nan,0,5,nan,nan,nan,nan,no feasible point on grid
+main_3,B,universal,1.0,0.3,nan,nan,nan,0,5,nan,nan,nan,nan,no feasible point on grid
+main_3,B,universal,1.0,0.5,nan,nan,nan,0,5,nan,nan,nan,nan,no feasible point on grid
+main_3,B,universal,1.0,0.8,nan,nan,nan,0,5,nan,nan,nan,nan,no feasible point on grid
+main_3,C,existing,0.145,0.3,nan,nan,nan,0,66,nan,nan,nan,nan,no feasible point on grid
+main_3,C,existing,0.145,0.5,nan,0.0,0.0,58,66,1.1381024080238884,0.30742421407089665,0.37,0.00016762523352284377,"feasible pairs=58; min(tau,theta)=(0.0,0.0)"
+main_3,C,existing,0.145,0.8,nan,0.0,0.0,58,66,1.1381024080238884,0.45961770960557247,0.37,0.00016793983017383764,"feasible pairs=58; min(tau,theta)=(0.0,0.0)"
+main_3,C,existing,0.3,0.3,nan,nan,nan,0,66,nan,nan,nan,nan,no feasible point on grid
+main_3,C,existing,0.3,0.5,nan,0.0,0.0,55,66,1.2792943567475916,0.307473469387755,0.5,1.2297984520075752e-08,"feasible pairs=55; min(tau,theta)=(0.0,0.0)"
+main_3,C,existing,0.3,0.8,nan,0.0,0.0,55,66,1.2792943567475916,0.499570207899876,0.5,1.2321754948643179e-08,"feasible pairs=55; min(tau,theta)=(0.0,0.0)"
+main_3,C,existing,0.6,0.3,nan,nan,nan,0,66,nan,nan,nan,nan,no feasible point on grid
+main_3,C,existing,0.6,0.5,nan,0.0,0.0,54,66,1.155017614065465,0.30747346938775494,0.5,1.500483107487509e-15,"feasible pairs=54; min(tau,theta)=(0.0,0.0)"
+main_3,C,existing,0.6,0.8,nan,0.0,0.0,54,66,1.155017614065465,0.5033213888510344,0.5,1.5035484870002626e-15,"feasible pairs=54; min(tau,theta)=(0.0,0.0)"
+main_3,C,existing,1.0,0.3,nan,nan,nan,0,66,nan,nan,nan,nan,no feasible point on grid
+main_3,C,existing,1.0,0.5,nan,0.0,0.0,54,66,1.104848828847866,0.307473469387755,0.5,4.4146074723358306e-23,"feasible pairs=54; min(tau,theta)=(0.0,0.0)"
+main_3,C,existing,1.0,0.8,nan,0.0,0.0,54,66,1.104848828847866,0.5033213082678931,0.5,4.42156329684456e-23,"feasible pairs=54; min(tau,theta)=(0.0,0.0)"
+main_3,C,existing,1.5,0.3,nan,nan,nan,0,66,nan,nan,nan,nan,no feasible point on grid
+main_3,C,existing,1.5,0.5,nan,0.0,0.0,54,66,1.081145843017307,0.307473469387755,0.5,1.1699904381967932e-30,"feasible pairs=54; min(tau,theta)=(0.0,0.0)"
+main_3,C,existing,1.5,0.8,nan,0.0,0.0,54,66,1.081145843017307,0.503321255815686,0.5,1.1707753740107157e-30,"feasible pairs=54; min(tau,theta)=(0.0,0.0)"
+main_3,C,universal,0.3,0.3,nan,nan,nan,0,12,nan,nan,nan,nan,no feasible point on grid
+main_3,C,universal,0.3,0.5,nan,nan,nan,0,12,nan,nan,nan,nan,no feasible point on grid
+main_3,C,universal,0.3,0.8,nan,nan,nan,0,12,nan,nan,nan,nan,no feasible point on grid
+main_3,C,universal,0.6,0.3,nan,nan,nan,0,12,nan,nan,nan,nan,no feasible point on grid
+main_3,C,universal,0.6,0.5,nan,nan,nan,0,12,nan,nan,nan,nan,no feasible point on grid
+main_3,C,universal,0.6,0.8,nan,nan,nan,0,12,nan,nan,nan,nan,no feasible point on grid
+main_3,C,universal,1.0,0.3,nan,nan,nan,0,12,nan,nan,nan,nan,no feasible point on grid
+main_3,C,universal,1.0,0.5,nan,nan,nan,0,12,nan,nan,nan,nan,no feasible point on grid
+main_3,C,universal,1.0,0.8,nan,nan,nan,0,12,nan,nan,nan,nan,no feasible point on grid
+main_3,C,existing,0.145,0.5,nan,1.0,1.0,1,1,2.5170709934221374,0.30742421407089665,1.0,0.0003858428214363004,"corner (tau,theta)=(1.0,1.0)"
+main_3,C,existing,0.3,0.5,nan,1.0,1.0,1,1,2.222936819563513,0.307473469387755,1.0,3.10384647506563e-08,"corner (tau,theta)=(1.0,1.0)"
+main_3,C,existing,0.6,0.5,nan,1.0,1.0,1,1,2.103308753712926,0.30747346938775494,1.0,3.787018268292585e-15,"corner (tau,theta)=(1.0,1.0)"
+main_3,C,existing,1.0,0.5,nan,1.0,1.0,1,1,2.059663036730365,0.307473469387755,1.0,1.1141877613717764e-22,"corner (tau,theta)=(1.0,1.0)"
+main_3,C,existing,1.5,0.5,nan,1.0,1.0,1,1,2.055139406282998,0.307473469387755,1.0,2.9528990636875836e-30,"corner (tau,theta)=(1.0,1.0)"
+main_3,C,universal,0.3,0.5,nan,1.0,1.0,0,1,0.6281253393931127,0.13247346938775492,1.0,3.546653101492218e-08,"corner (tau,theta)=(1.0,1.0)"
+main_3,C,universal,0.6,0.5,nan,1.0,1.0,0,1,0.6406714474174575,0.13247346938775495,1.0,4.3073325123157754e-15,"corner (tau,theta)=(1.0,1.0)"
+main_3,C,universal,1.0,0.5,nan,1.0,1.0,0,1,0.6557582443658758,0.13247346938775492,1.0,1.259560278708764e-22,"corner (tau,theta)=(1.0,1.0)"
+main_3,C,existing,0.145,0.5,nan,1.0,0.0,1,1,2.5170709934221374,0.30742421407089665,1.0,0.0003858428214363004,"corner (tau,theta)=(1.0,0.0)"
+main_3,C,existing,0.3,0.5,nan,1.0,0.0,1,1,2.222936819563513,0.307473469387755,1.0,3.10384647506563e-08,"corner (tau,theta)=(1.0,0.0)"
+main_3,C,existing,0.6,0.5,nan,1.0,0.0,1,1,2.103308753712926,0.30747346938775494,1.0,3.787018268292585e-15,"corner (tau,theta)=(1.0,0.0)"
+main_3,C,existing,1.0,0.5,nan,1.0,0.0,1,1,2.059663036730365,0.307473469387755,1.0,1.1141877613717764e-22,"corner (tau,theta)=(1.0,0.0)"
+main_3,C,existing,1.5,0.5,nan,1.0,0.0,1,1,2.055139406282998,0.307473469387755,1.0,2.9528990636875836e-30,"corner (tau,theta)=(1.0,0.0)"
+main_3,C,existing,0.145,0.5,nan,0.0,1.0,1,1,3.1448439802364323,0.30742421407089665,1.0,0.00015287769815050664,"corner (tau,theta)=(0.0,1.0)"
+main_3,C,existing,0.3,0.5,nan,0.0,1.0,1,1,2.5585887134951832,0.307473469387755,1.0,1.2297984520075752e-08,"corner (tau,theta)=(0.0,1.0)"
+main_3,C,existing,0.6,0.5,nan,0.0,1.0,1,1,2.31003522813093,0.30747346938775494,1.0,1.500483107487509e-15,"corner (tau,theta)=(0.0,1.0)"
+main_3,C,existing,1.0,0.5,nan,0.0,1.0,1,1,2.209697657695732,0.307473469387755,1.0,4.4146074723358306e-23,"corner (tau,theta)=(0.0,1.0)"
+main_3,C,existing,1.5,0.5,nan,0.0,1.0,1,1,2.162291686034614,0.307473469387755,1.0,1.1699904381967932e-30,"corner (tau,theta)=(0.0,1.0)"
+main_3,C,universal,0.3,0.5,nan,0.15,1.0,0,1,0.6248730529106307,0.13247346938775492,1.0,1.6401038782605025e-08,"corner (tau,theta)=(0.15,1.0)"
+main_3,C,universal,0.6,0.5,nan,0.15,1.0,0,1,0.636746343834116,0.13247346938775495,0.9999999999999999,1.981529583781511e-15,"corner (tau,theta)=(0.15,1.0)"
+main_3,C,universal,1.0,0.5,nan,0.15,1.0,0,1,0.6511007682988029,0.1324734693877549,1.0,5.79444726186306e-23,"corner (tau,theta)=(0.15,1.0)"

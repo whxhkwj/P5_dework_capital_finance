@@ -1,0 +1,136 @@
+{
+  "agent": "main_3",
+  "scope": "P5 A/B/C first-round full grid (independent run)",
+  "model_spec_version": "P5 base v0.1 (2026-12-22)",
+  "engine": {
+    "path": "agents/main_3/engine/china_macro_model_p5.py",
+    "sha256": "b3acf68d193d8e98a78fcc8fe005b830d767542342045a1c1998bc76f0833951"
+  },
+  "fixed": {
+    "chi_endog": false,
+    "sCap": 0.0,
+    "trans_share": 1.0,
+    "ration_finance": true,
+    "T": 80,
+    "eta": 0.4,
+    "eta_theta": 0.0,
+    "gov_loss": 0.0,
+    "flight_tau": 0.0,
+    "flight_theta": 0.0,
+    "tax_capture_erosion": 0.0,
+    "tax_replacement": 0.0,
+    "transfer_leakage": 0.0,
+    "coverage_omit": 0.0,
+    "theta_max": 1.0,
+    "dCap": 0.73,
+    "B_gov0": 0.685,
+    "land0": 0.036,
+    "ai_levy": 0.0
+  },
+  "grids": {
+    "gA_core": [
+      0.1,
+      0.145,
+      0.3,
+      0.6,
+      1.0,
+      1.5
+    ],
+    "mu_core": [
+      0.3,
+      0.5,
+      0.8
+    ],
+    "phi_max_core": [
+      0.5,
+      0.65,
+      0.8
+    ],
+    "tau_core": [
+      0.0,
+      0.1,
+      0.2,
+      0.3,
+      0.4,
+      0.5,
+      0.6,
+      0.7,
+      0.8,
+      0.9,
+      1.0
+    ],
+    "theta_core": [
+      0.0,
+      0.15,
+      0.3,
+      0.5,
+      0.75,
+      1.0
+    ],
+    "kappa_grid": [
+      0.0,
+      0.25,
+      0.5,
+      0.75,
+      1.0
+    ],
+    "univ_rates": [
+      0.2,
+      0.3,
+      0.4
+    ]
+  },
+  "counts": {
+    "A": 540,
+    "B": 654,
+    "C": 1098
+  },
+  "pass_counts": {
+    "A": 103,
+    "B": 184,
+    "C": 550
+  },
+  "ledger": {
+    "ledger_gap_max_per_route": {
+      "A": 0.0,
+      "B": 0.0,
+      "C": 0.0
+    },
+    "debt_B_gdp_max": {
+      "A": 0.7565606788841848,
+      "B": 0.7528043485330739,
+      "C": 0.7492080463242732
+    },
+    "debt_H_gdp_max": {
+      "A": 0.0,
+      "B": 0.0,
+      "C": 0.0
+    },
+    "dCap": 0.73,
+    "hCap": 0.05
+  },
+  "b_tau1_limit": {
+    "n": 66,
+    "n_pass": 28,
+    "gates": {
+      "econ": 26,
+      "none": 28,
+      "omega": 12
+    },
+    "Omega": [
+      0.6190945554305199,
+      2.222936819563513,
+      3.4821895589621126
+    ],
+    "minC": [
+      0.0724734693877549,
+      0.23247346938775493,
+      0.5033213888510344
+    ],
+    "A_Y": [
+      1.0,
+      1.0,
+      1.0
+    ]
+  }
+}

@@ -1,0 +1,141 @@
+{
+  "agent": "p2_politics",
+  "model": "politics_transition_v1",
+  "T": 40,
+  "thresholds": {
+    "AC": 0.6,
+    "CC": 0.65,
+    "KC": 0.5,
+    "SI": 0.55,
+    "Omega": 1.0,
+    "Cmin": 0.3,
+    "dCap": 0.73,
+    "debt_crash_mult": 1.5,
+    "debt_persist": 3
+  },
+  "calibration": {
+    "low": {
+      "eta_tau": 0.05,
+      "eta_theta": 0.05,
+      "gov_loss": 0.1,
+      "premium_buyout": 0.0,
+      "premium_equity": 0.0,
+      "overload": 0.1,
+      "a_learn": 0.15,
+      "r_d": 0.03,
+      "k2_exprop": 0.15,
+      "omit": 0.0,
+      "leak": 0.0,
+      "sI": 0.18
+    },
+    "base": {
+      "eta_tau": 0.1,
+      "eta_theta": 0.1,
+      "gov_loss": 0.2,
+      "premium_buyout": 0.15,
+      "premium_equity": 0.1,
+      "overload": 0.2,
+      "a_learn": 0.1,
+      "r_d": 0.04,
+      "k2_exprop": 0.25,
+      "omit": 0.05,
+      "leak": 0.1,
+      "sI": 0.12
+    },
+    "high": {
+      "eta_tau": 0.18,
+      "eta_theta": 0.18,
+      "gov_loss": 0.3,
+      "premium_buyout": 0.3,
+      "premium_equity": 0.2,
+      "overload": 0.3,
+      "a_learn": 0.06,
+      "r_d": 0.055,
+      "k2_exprop": 0.4,
+      "omit": 0.15,
+      "leak": 0.2,
+      "sI": 0.08
+    }
+  },
+  "grid": {
+    "route": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "X"
+    ],
+    "order": [
+      "tax-first",
+      "buyout-first",
+      "delivery-first",
+      "mixed"
+    ],
+    "speed": [
+      1,
+      5,
+      10,
+      20
+    ],
+    "lag": [
+      0,
+      1,
+      2
+    ],
+    "gA": [
+      0.145,
+      0.3,
+      0.6
+    ],
+    "mu": [
+      0.3,
+      0.5,
+      0.8
+    ],
+    "calibration": [
+      "low",
+      "base",
+      "high"
+    ]
+  },
+  "route_target": {
+    "A": [
+      0.0,
+      0.0,
+      "NA"
+    ],
+    "B": [
+      1.0,
+      0.0,
+      "T_tax"
+    ],
+    "C": [
+      0.2,
+      1.0,
+      "T_equity"
+    ],
+    "D": [
+      0.2,
+      1.0,
+      "T_buyout"
+    ],
+    "X": [
+      1.0,
+      1.0,
+      "T_dual"
+    ]
+  },
+  "bridge": {
+    "ADD": 0.4,
+    "WINDOW": 10,
+    "RATE": 0.04,
+    "REPAY": 0.05
+  },
+  "accounting": {
+    "B_net": "TM_t cash transfer bill",
+    "A": "tax_cap + equity_div (+ kappa*Y for route A)",
+    "Omega": "A_avail/B_net",
+    "ledger": "D roll identity, residual≤1e-8"
+  },
+  "notes": "Political indices are computable state variables with explicit thresholds; see report.md for formulas and sensitivity."
+}

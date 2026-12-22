@@ -1,0 +1,11 @@
+kind,block,param,value,gA,trans_share,eval_kappa,kappa_star,minC,omega_min,Cend,sLmin9,phase2_success,baseline_outcome,note
+e4_infeasible_corner,resp,resp,0.25,0.145,1.0,1.0,,0.2545,4.8383,0.2545,,false,crash,not feasible at kappa=1.0
+e4_infeasible_corner,resp,resp,0.25,0.300,1.0,1.0,,0.2545,4.1034,0.2545,,false,crash,not feasible at kappa=1.0
+e4_infeasible_corner,resp,resp,0.25,0.600,1.0,1.0,,0.2545,3.8365,0.2545,,false,crash,not feasible at kappa=1.0
+e4_infeasible_corner,phi_max,phi_max,0.5,0.145,1.0,1.0,,0.2985,3.9737,0.2985,,false,crash,not feasible at kappa=1.0
+e4_infeasible_corner,phi_max,phi_max,0.5,0.300,1.0,1.0,,0.2985,3.3590,0.2985,,false,crash,not feasible at kappa=1.0
+e4_infeasible_corner,phi_max,phi_max,0.5,0.600,1.0,1.0,,0.2985,3.1243,0.2985,,false,crash,not feasible at kappa=1.0
+fine_grid_kstar,frontier,gA,0.70,0.70,0.5,,0.4867,0.5978,1.0000,0.5978,,true,crash,18-iteration bisection at tau=0.50
+fine_grid_kstar,frontier,gA,0.80,0.80,0.5,,0.4681,0.5978,1.0000,0.5978,,true,crash,18-iteration bisection at tau=0.50
+m1_gate,M1_ce,gA,0.1487,0.1487,0.0,0.5,,0.7657,1.3079,0.8323,0.5000,true,smooth,nine-period minimum employment share
+m1_gate,M1_ce,gA,0.1488,0.1488,0.0,0.5,,0.7657,1.3076,0.8323,0.4999,true,crash,nine-period minimum employment share

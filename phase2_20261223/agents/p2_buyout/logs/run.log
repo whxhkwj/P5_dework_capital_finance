@@ -1,0 +1,4 @@
+=== P5 Phase2 Agent2 buyout model: grid run ===
+total rows: 2199
+failures/non-viable rows: 2037
+viable=162  phase2_success=352  max ledger_gap=7.216e-16

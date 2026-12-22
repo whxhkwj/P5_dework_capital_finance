@@ -1,0 +1,110 @@
+{
+  "model_name": "soe_two_region_v1",
+  "T": 30,
+  "alpha_K": 0.6,
+  "alpha_D": 0.4,
+  "alpha_M": 0.6,
+  "alpha_F": 0.4,
+  "delta": 0.06,
+  "i_rate": 0.04,
+  "beta_disc": 0.96,
+  "r_bar": 0.12,
+  "mu_TM": 0.5,
+  "leak": 0.0,
+  "TM_ratio": 0.4192,
+  "Cmin_per_Y0": 0.3,
+  "B0_over_Y0": 0.685,
+  "dCap": 0.73,
+  "tau_F": 0.15,
+  "phi_frag": 0.5,
+  "s_min_hollow": 0.3,
+  "s_min_collapse": 0.1,
+  "tiers": {
+    "low": {
+      "rho0": 0.03,
+      "beta_reloc": 0.5,
+      "c_unil": 0.02,
+      "c_coord": 0.08,
+      "g0": 0.05,
+      "g_rate": 0.05,
+      "lambda_ctrl": 0.04,
+      "lambda_shadow": 0.03,
+      "eps_ctrl": 0.03,
+      "xi": 0.8,
+      "zeta": 0.2,
+      "a_home": 0.12,
+      "j_pub": 0.35,
+      "iota_priv": 0.5
+    },
+    "base": {
+      "rho0": 0.08,
+      "beta_reloc": 1.0,
+      "c_unil": 0.03,
+      "c_coord": 0.1,
+      "g0": 0.15,
+      "g_rate": 0.1,
+      "lambda_ctrl": 0.08,
+      "lambda_shadow": 0.05,
+      "eps_ctrl": 0.05,
+      "xi": 1.0,
+      "zeta": 0.3,
+      "a_home": 0.2,
+      "j_pub": 0.5,
+      "iota_priv": 0.6
+    },
+    "high": {
+      "rho0": 0.12,
+      "beta_reloc": 1.5,
+      "c_unil": 0.04,
+      "c_coord": 0.12,
+      "g0": 0.25,
+      "g_rate": 0.15,
+      "lambda_ctrl": 0.12,
+      "lambda_shadow": 0.08,
+      "eps_ctrl": 0.08,
+      "xi": 1.2,
+      "zeta": 0.4,
+      "a_home": 0.28,
+      "j_pub": 0.6,
+      "iota_priv": 0.7
+    }
+  },
+  "grid": {
+    "m": [
+      0.3,
+      0.6,
+      0.8,
+      0.9
+    ],
+    "regime": [
+      "unilateral",
+      "coordination",
+      "fragmented",
+      "capital_control"
+    ],
+    "tau": [
+      0.0,
+      0.25,
+      0.5,
+      0.75,
+      1.0
+    ],
+    "theta": [
+      0.0,
+      0.25,
+      0.5,
+      0.75,
+      1.0
+    ],
+    "gA": [
+      0.1,
+      0.3,
+      0.6
+    ],
+    "calibration": [
+      "low",
+      "base",
+      "high"
+    ]
+  }
+}

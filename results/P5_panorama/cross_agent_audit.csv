@@ -1,0 +1,7 @@
+route,reference,compared,rows_ref,rows_compared,common_unique,only_ref,only_compared,mismatch_rows,max_abs_diff,duplicate_keys_compared
+A,main_2,main_1,540,540,540,0,0,0,0.0,0
+A,main_2,main_3,540,540,540,0,0,0,0.0,0
+B,main_2,main_1,654,654,654,0,0,0,0.0,0
+B,main_2,main_3,654,654,654,0,0,0,0.0,0
+C,main_2,main_1,1098,1106,1098,0,2,0,0.0,6
+C,main_2,main_3,1098,1098,1098,0,0,0,0.0,0

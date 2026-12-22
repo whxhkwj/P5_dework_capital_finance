@@ -1,0 +1,15 @@
+route,transfer_design,binding_gate,n_runs,n_pass
+A,existing,econ,80,0
+A,existing,none,85,85
+A,existing,omega,105,0
+A,universal,econ,162,0
+A,universal,none,18,18
+A,universal,omega,90,0
+B,existing,econ,182,0
+B,existing,none,184,184
+B,existing,omega,228,0
+B,universal,omega,60,0
+C,existing,econ,275,0
+C,existing,none,558,558
+C,existing,omega,165,0
+C,universal,omega,108,0

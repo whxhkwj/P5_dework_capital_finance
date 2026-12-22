@@ -1,0 +1,138 @@
+{
+  "agent": "con_capexit",
+  "engine": "engine/china_macro_model_p5.py",
+  "engine_sha256": "b3acf68d193d8e98a78fcc8fe005b830d767542342045a1c1998bc76f0833951",
+  "defaults": {
+    "chi_endog": false,
+    "sCap": 0.0,
+    "trans_share": 1.0,
+    "ration_finance": true,
+    "T": 80,
+    "eta": 0.4,
+    "theta_max": 1.0,
+    "gov_loss": 0.0,
+    "dCap": 0.73,
+    "B_gov0": 0.685,
+    "land0": 0.036,
+    "transfer_design": "existing",
+    "univ_rate": 0.3,
+    "transfer_leakage": 0.0,
+    "coverage_omit": 0.0,
+    "phi_max": 0.65,
+    "phi_base": 0.15,
+    "resp": 0.5,
+    "tau_ref": 0.15,
+    "theta_ref": 0.0
+  },
+  "scenarios": {
+    "S0_ideal": {
+      "flight_tau": 0.0,
+      "flight_theta": 0.0,
+      "tax_capture_erosion": 0.0,
+      "eta_theta": 0.0
+    },
+    "S1_mild": {
+      "flight_tau": 0.5,
+      "flight_theta": 0.5,
+      "tax_capture_erosion": 0.25,
+      "eta_theta": 0.1
+    },
+    "S2_strong": {
+      "flight_tau": 1.0,
+      "flight_theta": 1.0,
+      "tax_capture_erosion": 0.5,
+      "eta_theta": 0.2
+    },
+    "S3_severe": {
+      "flight_tau": 1.5,
+      "flight_theta": 1.5,
+      "tax_capture_erosion": 0.75,
+      "eta_theta": 0.3
+    }
+  },
+  "grids": {
+    "gA": [
+      0.145,
+      0.3,
+      0.6,
+      1.0,
+      1.5
+    ],
+    "kappa": [
+      0.0,
+      0.25,
+      0.5,
+      0.75,
+      1.0
+    ],
+    "tau_B": [
+      0.0,
+      0.25,
+      0.5,
+      0.75,
+      1.0
+    ],
+    "tau_C": [
+      0.0,
+      0.15,
+      0.5,
+      0.75,
+      1.0
+    ],
+    "theta_C": [
+      0.0,
+      0.15,
+      0.5,
+      0.75,
+      1.0
+    ],
+    "mu": [
+      0.3,
+      0.5,
+      0.8
+    ]
+  },
+  "scan_grids": {
+    "scan_flight_tau": {
+      "factor": "flight_tau",
+      "values": [
+        0.0,
+        0.5,
+        1.0,
+        1.5
+      ]
+    },
+    "scan_flight_theta": {
+      "factor": "flight_theta",
+      "values": [
+        0.0,
+        0.5,
+        1.0,
+        1.5
+      ]
+    },
+    "scan_erosion": {
+      "factor": "tax_capture_erosion",
+      "values": [
+        0.0,
+        0.25,
+        0.5,
+        0.75,
+        1.0
+      ]
+    },
+    "scan_eta_theta": {
+      "factor": "eta_theta",
+      "values": [
+        0.0,
+        0.1,
+        0.2,
+        0.3
+      ]
+    }
+  },
+  "ledger_hard_condition": "ledger_gap_max <= 1e-8",
+  "row_count": 951,
+  "grid_count": 900,
+  "failure_count": 695
+}

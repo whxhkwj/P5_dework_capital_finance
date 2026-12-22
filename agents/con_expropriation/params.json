@@ -1,0 +1,110 @@
+{
+  "agent": "con_expropriation",
+  "generated_at": "2026-12-22T23:34:54",
+  "engine_sha256": "58c389a811f09670a15e1c1cbf31ddb97bc59fa90fe53f41b0fa99079f48b358",
+  "base_params": {
+    "chi_endog": false,
+    "sCap": 0.0,
+    "trans_share": 1.0,
+    "ration_finance": true,
+    "T": 80,
+    "flight_tau": 0.0,
+    "flight_theta": 0.0,
+    "tax_capture_erosion": 0.0,
+    "ai_levy": 0.0,
+    "eta": 0.4,
+    "phi_max": 0.65,
+    "phi_base": 0.15,
+    "resp": 0.5,
+    "transfer_design": "existing",
+    "univ_rate": 0.3,
+    "transfer_leakage": 0.0,
+    "coverage_omit": 0.0
+  },
+  "grids": {
+    "theta_max": [
+      1.0,
+      0.75,
+      0.5,
+      0.25
+    ],
+    "gov_loss": [
+      0.0,
+      0.1,
+      0.25,
+      0.4
+    ],
+    "eta_theta": [
+      0.0,
+      0.1,
+      0.2,
+      0.3
+    ],
+    "gA": [
+      0.145,
+      0.3,
+      0.6,
+      1.0,
+      1.5
+    ],
+    "kappa": [
+      0.0,
+      0.5,
+      1.0
+    ],
+    "mu": [
+      0.3,
+      0.5,
+      0.8
+    ],
+    "tau_B": [
+      0.0,
+      0.25,
+      0.5,
+      0.75,
+      1.0
+    ],
+    "tau_C": [
+      0.0,
+      0.15,
+      0.5,
+      0.75,
+      1.0
+    ],
+    "theta_C": [
+      0.0,
+      0.15,
+      0.5,
+      0.75,
+      1.0
+    ]
+  },
+  "scenarios": {
+    "ideal": {
+      "theta_max": 1.0,
+      "gov_loss": 0.0,
+      "eta_theta": 0.0
+    },
+    "mild": {
+      "theta_max": 0.75,
+      "gov_loss": 0.1,
+      "eta_theta": 0.1
+    },
+    "moderate": {
+      "theta_max": 0.5,
+      "gov_loss": 0.25,
+      "eta_theta": 0.2
+    },
+    "severe": {
+      "theta_max": 0.25,
+      "gov_loss": 0.4,
+      "eta_theta": 0.3
+    }
+  },
+  "counts": {
+    "total_rows": 1040,
+    "failures": 403,
+    "successes": 637
+  },
+  "ledger_gap_max": 0.0
+}

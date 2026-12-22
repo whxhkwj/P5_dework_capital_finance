@@ -1,0 +1,33 @@
+[2026-12-22 23:42:06] P5 main_3 A/B/C first-round full grid start
+[2026-12-22 23:42:06] engine dir: /home/user/p2_work/P5_work_20261222/agents/main_3/engine
+[2026-12-22 23:42:06] route A: 540 parameter combinations
+[2026-12-22 23:42:07]   A progress 100/540
+[2026-12-22 23:42:07]   A progress 200/540
+[2026-12-22 23:42:07]   A progress 300/540
+[2026-12-22 23:42:08]   A progress 400/540
+[2026-12-22 23:42:08]   A progress 500/540
+[2026-12-22 23:42:08] route A done: total=540 pass=103 fail=437
+[2026-12-22 23:42:08] route B: 654 parameter combinations
+[2026-12-22 23:42:09]   B progress 100/654
+[2026-12-22 23:42:09]   B progress 200/654
+[2026-12-22 23:42:09]   B progress 300/654
+[2026-12-22 23:42:10]   B progress 400/654
+[2026-12-22 23:42:10]   B progress 500/654
+[2026-12-22 23:42:10]   B progress 600/654
+[2026-12-22 23:42:10] route B done: total=654 pass=184 fail=470
+[2026-12-22 23:42:10] route C: 1098 parameter combinations
+[2026-12-22 23:42:11]   C progress 100/1098
+[2026-12-22 23:42:11]   C progress 200/1098
+[2026-12-22 23:42:11]   C progress 300/1098
+[2026-12-22 23:42:12]   C progress 400/1098
+[2026-12-22 23:42:12]   C progress 500/1098
+[2026-12-22 23:42:13]   C progress 600/1098
+[2026-12-22 23:42:13]   C progress 700/1098
+[2026-12-22 23:42:13]   C progress 800/1098
+[2026-12-22 23:42:14]   C progress 900/1098
+[2026-12-22 23:42:14]   C progress 1000/1098
+[2026-12-22 23:42:14] route C done: total=1098 pass=550 fail=548
+[2026-12-22 23:42:14] failure_summary: 1455 rows -> /home/user/p2_work/P5_work_20261222/agents/main_3/outputs/failure_summary.csv
+[2026-12-22 23:42:14] grid run finished in 8.0s; counts={'A': 540, 'B': 654, 'C': 1098}
+[2026-12-22 23:42:16] make_outputs: {'A': {'n': 540, 'n_pass': 103, 'gates': {'omega': 195, 'econ': 242, 'none': 103}}, 'B': {'n': 654, 'n_pass': 184, 'gates': {'omega': 288, 'econ': 182, 'none': 184}}, 'C': {'n': 1098, 'n_pass': 550, 'gates': {'omega': 273, 'econ': 275, 'none': 550}}}
+[2026-12-22 23:42:16] ledger max per route: {'A': 0.0, 'B': 0.0, 'C': 0.0}; B/Y max: {'A': 0.7566, 'B': 0.7528, 'C': 0.7492}; H/Y max: {'A': 0.0, 'B': 0.0, 'C': 0.0}

@@ -1,0 +1,11 @@
+wrote /home/user/p2_work/P5_work_20261222/results/P5_panorama/stacked_stress_grid.csv 456
+                       n  succ    om_max  minC_max  ledger_max
+scenario       route                                          
+ideal          B      18    18  2.517071  0.503321         0.0
+               C      96    90  3.042045  0.503321         0.0
+mild_stack     B      18     4  1.085566  0.503321         0.0
+               C      96     8  1.085566  0.503321         0.0
+moderate_stack B      18     0  0.631330  0.312133         0.0
+               C      96     0  0.631330  0.312133         0.0
+severe_stack   B      18     0  0.471042  0.201736         0.0
+               C      96     0  0.471042  0.201736         0.0

@@ -1,0 +1,10 @@
+local trough: gA=0.886 Omega_min=1.0005 (t=6)
+rounds to 1.002: gA=0.884 Omega_min=1.0018
+rounds to 1.002: gA=0.890 Omega_min=1.0015
+rounds to 1.002: gA=0.892 Omega_min=1.0021
+gA=0.880 Omega_min=1.0045
+gA=0.886 Omega_min=1.0005
+gA=0.890 Omega_min=1.0015
+gA=0.892 Omega_min=1.0021
+gA=0.900 Omega_min=1.0042
+rows=47 written

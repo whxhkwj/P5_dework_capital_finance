@@ -1,0 +1,101 @@
+{
+  "agent": "p2_capital",
+  "model": "endogenous_capital_v1",
+  "horizon_T": 40,
+  "Cmin": 0.3,
+  "MU_TM": 0.5,
+  "TM_entitlement": 0.3,
+  "calibration": {
+    "low": {
+      "delta": 0.04,
+      "m": 0.3,
+      "sigma_reloc": 0.5,
+      "lambda_reloc": 0.2,
+      "gov_loss": 0.1,
+      "aM": 0.35,
+      "aF": 0.35,
+      "aD": 0.3,
+      "s0": 0.18,
+      "s_r": 0.4,
+      "q_admin": 0.98,
+      "rho": 0.06,
+      "r_star": 0.08,
+      "K0_over_Y0": 2.5
+    },
+    "base": {
+      "delta": 0.07,
+      "m": 0.5,
+      "sigma_reloc": 1.0,
+      "lambda_reloc": 0.3,
+      "gov_loss": 0.2,
+      "aM": 0.35,
+      "aF": 0.35,
+      "aD": 0.3,
+      "s0": 0.21,
+      "s_r": 0.6,
+      "q_admin": 0.95,
+      "rho": 0.06,
+      "r_star": 0.08,
+      "K0_over_Y0": 2.5
+    },
+    "high": {
+      "delta": 0.1,
+      "m": 0.7,
+      "sigma_reloc": 1.5,
+      "lambda_reloc": 0.5,
+      "gov_loss": 0.3,
+      "aM": 0.35,
+      "aF": 0.35,
+      "aD": 0.3,
+      "s0": 0.24,
+      "s_r": 0.8,
+      "q_admin": 0.9,
+      "rho": 0.06,
+      "r_star": 0.08,
+      "K0_over_Y0": 2.5
+    }
+  },
+  "grids": {
+    "tau": [
+      0.0,
+      0.25,
+      0.5,
+      0.75,
+      1.0
+    ],
+    "theta": [
+      0.0,
+      0.25,
+      0.5,
+      0.75,
+      1.0
+    ],
+    "gA": [
+      0.1,
+      0.3,
+      0.6
+    ]
+  },
+  "accounting": {
+    "theta_definition": "税后利润的公共股权份额（与 Phase1 一致）；若改税前利润份额，不得再叠加 tau*Pi（重复索取）",
+    "tax_cap": "tau * q_admin * Pi_dom（Pi_dom 为国内留存资本收入）",
+    "equity_div": "theta(1-tau) * q_admin * (1-gov_loss*theta) * Pi_dom（不重复乘 q_reloc）",
+    "governance_cost_unit": "占当期 GDP；gcost = gov_loss*theta*equity_div，单列治理效率损耗",
+    "debt": "本模型不开赤字；公共/私人投资不足记 pub_inv_gap/priv_cash_gap，转移缺口记 transfer_shortfall，不隐藏为债务",
+    "avoid_double_take": "T_dual(tau=1,theta=1) 在税后股权口径下 equity_div=0，仅为会计极限对照，非推荐终局"
+  },
+  "parameter_ranges": {
+    "delta": "0.04–0.10（spec §2.1；资本折旧年率，low/base/high）",
+    "m": "0.30–0.70（移动 AI 资本份额；spec §3.1 .3–.9）",
+    "sigma_reloc": "0.5–1.5（relocation 弹性/逆调整成本；spec 0–2）",
+    "lambda_reloc": "0.20–0.50（外迁存量向目标份额趋近的调整速度，0–1）",
+    "gov_loss": "0.10–0.30（公共股权治理效率损失；spec 0–.30）",
+    "s0": "0.18–0.24（基准总投资/产出率，锚定折旧+稳态资本深化）",
+    "s_r": "0.40–0.80（投资率对超额净回报的反应强度；调整成本逆系数）",
+    "q_admin": "0.90–0.98（征管/登记能力情景率，非 Phase1 erosion 线性函数）",
+    "rho": "0.06（私人贴现/要求回报）",
+    "r_star": "0.08（境外替代净回报）",
+    "alpha_M/alpha_F/alpha_D": "要素产出弹性，CRTS=1；D 为数据/土地/频谱固定因子",
+    "gA": "自动化档位水平移入生产系数；年度技术漂移固定 2%，避免高 gA 年复利造成虚假 GDP 膨胀"
+  }
+}

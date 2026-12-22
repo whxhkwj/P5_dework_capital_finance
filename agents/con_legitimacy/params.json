@@ -1,0 +1,82 @@
+{
+  "generated_at": "2026-12-22T23:35:22.952609",
+  "fixed": {
+    "chi_endog": false,
+    "sCap": 0.0,
+    "trans_share": 1.0,
+    "ration_finance": true,
+    "phi_base": 0.15,
+    "resp": 0.5,
+    "eta": 0.4,
+    "eta_theta": 0.0,
+    "gov_loss": 0.0,
+    "flight_tau": 0.0,
+    "flight_theta": 0.0,
+    "tax_capture_erosion": 0.0,
+    "theta_max": 1.0,
+    "dCap": 0.73,
+    "B_gov0": 0.685,
+    "land0": 0.036,
+    "transfer_leakage": 0.0,
+    "coverage_omit": 0.0,
+    "transition_years": 0
+  },
+  "grids": {
+    "gA": [
+      0.145,
+      0.3,
+      0.6,
+      1.0,
+      1.5
+    ],
+    "mu": [
+      0.3,
+      0.5,
+      0.8
+    ],
+    "A_kappa": [
+      0.0,
+      0.25,
+      0.5,
+      0.75,
+      1.0
+    ],
+    "B_tau_K": [
+      0.0,
+      0.25,
+      0.5,
+      0.75,
+      1.0
+    ],
+    "C_tau_K": [
+      0.0,
+      0.15,
+      0.5,
+      0.75,
+      1.0
+    ],
+    "C_theta": [
+      0.0,
+      0.15,
+      0.5,
+      0.75,
+      1.0
+    ]
+  },
+  "thresholds": {
+    "CCOV_MAIN": 0.8,
+    "CCOV_ALT": 0.9,
+    "STRESS_THRESH": 0.5
+  },
+  "gate_definitions": {
+    "L1": "not social_crash (P4 stress/social_crash gate).",
+    "L2": "Omega_min>=1 AND coverage_metric>=CCOV_MAIN.",
+    "L2b": "L2 AND per-capita cash/recipient >= Cmin (adequacy gate).",
+    "L3": "minC>=Cmin AND Omega_min>=1 AND coverage_metric>=CCOV_MAIN AND no social/debt crash.",
+    "L4": "rupture=max(1-minC/Cmin, stress_peak/thresh-1, 1-coverage); pass if rupture<=0.20 (strict) / <=0.50 (lenient).",
+    "hidden_pressure": "L1 passes but minC<Cmin: social gate misses below-floor consumption inside the cash-covered group."
+  },
+  "n_runs": 806,
+  "n_errors": 0,
+  "ledger_gap_max": 0.0
+}
