@@ -114,3 +114,8 @@ for i,r in d.iterrows():
 pd.DataFrame(rows).to_csv(os.path.join(OUT,'Phase2_terminal_comparison.csv'),index=False)
 print('zoo rows',len(z),'compact rows',len(rows),'terminal rows',len(rows))
 print('fullgrid counts saved')
+
+# Canonical layer (minC_ratio, claim_eff, T_dual -> accounting limit) is built on
+# top of the two tables above, so the whole Phase 2 summary is one command.
+import subprocess, sys
+subprocess.run([sys.executable, os.path.join(BASE,'scripts','build_canonical_evaluation.py')], check=True)

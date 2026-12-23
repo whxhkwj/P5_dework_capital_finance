@@ -5,9 +5,13 @@
 输入：`P5_phase2_spec.md`、`P5_phase1_audit.md`、`shared/phase2_contract.md`、五个结构 Agent 的 `outputs/`、`report.md`、`params.json`、`logs/run.log`。  
 范围：只做结构模型比较与综合判断；不改 Phase 1/P4/P3，不写论文全文，不投稿，不推 git。
 
+**canonical 修订（2026-12-23）：** 本版在原始 Agent 输出之上加统一评价层（`results/canonical/`）。消费地板统一为 `minC_ratio = min_t C_t/C_floor`，公共索取统一为 `claim_eff = 1-(1-τ_K)(1-θ)`，`T_dual` 改标 `T_public_full`、只作会计极限、不进制度排名。各节表格里的 `minC/Cmin` 列即 `minC_ratio`；原始口径差异见 §1.3。
+
 ---
 
 ## 0. 结论摘要
+
+0. **统一口径后的终局状态：** 56 个终局行中 `feasible_structural 4`（buyout low `T_equity`、buyout low `T_buyout`、capital high `T_mixed`，加 1 行 `T_public_full` 不排名）、`accounting_only 10`、`infeasible 42`。全网格 4,234 行中 `minC_ratio≥1` 的 1,545 行；按 Agent 的地板通过率 delivery 14.4%、politics 0%（16 行代表集）、global 32.2%、buyout 40.6%、capital 47.1%。**消费地板是比 Ω 更紧的门。**
 
 1. **五路结构模型全部跑通，账本闭合。** 五个 Agent 的 `zoo_rows.csv` 共 4,234 行，31 列 schema 逐列一致；全网格分别为 capital 234、buyout 2,199、global 3,600、delivery 23,085、politics 6,480 行。所有主表 `ledger_gap_max ≤ 7.22e-16`，无手工删失败行。
 2. **`A_end/GDP=1` 不是账本闭合条件，而是“完全捕获 + 无治理损耗 + 无外迁”的会计极限。** 无劳动稳态下资本收入=GDP；若 `q=1`，`τ=1,θ=0` 或 `θ=1,τ=0` 都给出 `A=GDP`。但结构模型中 `A_end/GDP` 仅 0.3–0.9，这是税基、外迁、治理、公共投资的捕获损失，**不是账本漏记**；五个模型的预算恒等式都闭合。
@@ -34,22 +38,22 @@
 
 ### 1.2 五个终局定义
 
-| 终局 | 设定 | 会计/制度含义 |
-|---|---|---|
-| `T_tax` | `τ=1, θ=0` | 100% 资本利润税；无股权治理/补偿成本 |
-| `T_equity` | `τ=0, θ=1`（或低 τ） | 100% 公共股权/国民财富基金；有治理与公共投资效率问题 |
-| `T_mixed` | `τ∈(0,1), θ∈(0,1)` | 税+股权组合；本报告取 `τ=.5,θ=.5` 或 buyout 的 `.35/.50` |
-| `T_buyout` | 路径买断到 `θ=1`，买断后 `τ` 可低 | 成本在过渡期：补偿、债务、通胀、治理 |
-| `T_dual` | `τ=1, θ=1` | **仅会计极限**：税后股权口径下 `equity_div=θ(1−τ)qπ=0`，不构成独立制度 |
+| 终局 | 设定 | `claim_eff` | 会计/制度含义 |
+|---|---|---:|---|
+| `T_tax` | `τ=1, θ=0` | 1 | 100% 资本利润税；无股权治理/补偿成本 |
+| `T_equity` | `τ=0, θ=1`（或低 τ） | 1 | 100% 公共股权/国民财富基金；有治理与公共投资效率问题 |
+| `T_mixed` | `τ∈(0,1), θ∈(0,1)` | `τ+θ(1−τ)` | 税+股权组合；本报告取 `τ=.5,θ=.5`（.75）或 buyout 的 `.35/.50`（.675） |
+| `T_buyout` | 路径买断到 `θ=1`，买断后 `τ` 可低 | →1 | 成本在过渡期：补偿、债务、通胀、治理 |
+| `T_public_full`（原 `T_dual`） | `τ=1, θ=1` | 1（**不是 2**） | **仅会计极限**：税后股权口径下 `equity_div=θ(1−τ)qπ=0`，不构成独立制度；`regime_rank_eligible=False` |
 
-**关键口径：** 所有模型都口头采用“`θ` 是税后利润的公共股权份额”，因此 `τ=1` 时股权分红为 0，`T_dual` 不应被理解为“对同一笔利润拿两次”。若把 `θ` 改成“税前利润份额”，就必须改公式为 `θ·q·π`，不能再叠加 `τ·q·π`，否则是重复索取。
+**关键口径：** 所有模型都口头采用“`θ` 是税后利润的公共股权份额”（`equity_base=after_tax`），因此 `τ=1` 时股权分红为 0，`T_public_full` 不应被理解为“对同一笔利润拿两次”。若把 `θ` 改成“税前利润份额”，就必须改公式为 `θ·q·π`，不能再叠加 `τ·q·π`，否则是重复索取。两种口径下公共索取的并集都是 `claim_eff = 1-(1-τ)(1-θ)`。
 
 ### 1.3 跨模型可比性说明（必须显式看）
 
-1. **`minC` 口径不完全一致。** `p2_capital`、`p2_buyout` 的 `minC` 是消费/GDP 水平（地板 `.30`）；`p2_global`、`p2_delivery`、`p2_politics` 的 `minC` 实际是 `C/Cmin` 比率（`C_min_over_Cmin` 列）。本报告汇总时另算 `consumption_floor_ratio`：capital/buyout 用 `minC/0.30`，其余用 `C_min_over_Cmin`。**不要直接拿两列 `minC` 比大小。**
+1. **`minC` 口径不完全一致，统一列是 `minC_ratio`。** `p2_capital`、`p2_buyout` 的 `minC` 是消费/GDP 水平（地板 `.30`）；`p2_global`、`p2_delivery`、`p2_politics` 的 `minC` 实际是 `C/Cmin` 比率（`C_min_over_Cmin` 列）。canonical 层把两者统一成 `minC_ratio = min_t C_t/C_floor`（`minC_ratio_source` 记录来源；原始值保留为 `minC_raw`），`minC_floor_pass = minC_ratio≥1`。**不要直接拿两列原始 `minC` 比大小。**
 2. **`A_end/GDP` 口径不完全一致。** capital 的 `A_end` 是资本收入征收额（再扣公共投资后才是 `A_avail`）；buyout 的 `A_end` 是公共毛收入；global 的 `A` 是留存产出上的公共收入；delivery 的 `A_engine` 是外生财政路径。它们都不能直接当“可分配净收入”。本报告只在**同一模型内**比较 `A_end/GDP`。
 3. **`viable` 与 `phase2_success` 不是一回事。** `phase2_success` 主要是 `Ω≥1`、`minC` 不破、账本闭合；`viable` 还叠加结构/政治门（资本流动、治理、债务、合法性、补偿可信度）。例如 capital base 的 `T_equity` `phase2_success=True` 但 `viable=False`（capital_flow 门）。本报告以 `viable` 为主判据，`phase2_success` 作会计层对照。
-4. **`T_dual` 实现存在模型间差异。** capital 的 `T_dual` 与 `T_tax` 在 `A/q/K` 上完全同值；buyout 的 `T_dual` 在数值上更接近 `T_equity`（受治理成本/公共投资份额路径影响）；global 的 `T_dual` 约等于 `T_tax` 扣治理成本。**因此 `T_dual` 只作会计极限检查，不进入制度排名。**
+4. **`T_dual` 实现存在模型间差异，canonical 层已显式分类。** `Phase2_T_dual_audit.csv`（11 行）用同模型、同校准的 `T_tax`/`T_equity` 最近邻判定：capital（low/base/high）与 global（三种制度）为 `tax_equivalent`；buyout（三档）为 `equity_equivalent`；politics base 为 `equity_equivalent`、low 为 `tax_equivalent`。**因此 `T_dual` 只作会计极限检查（`T_public_full`），不进入制度排名；源模型的一致化留给 Phase 3 统一引擎。**
 5. **`p2_politics` 的路径水平值不可与其它模型直接比。** 其 `Y` 路径按 `gA` 复利到数千，属模型内相对指数；该 Agent 的结论只用于政治门/顺序/时滞排序，不用于绝对产出比较。
 6. **`p2_capital` 的消费门有“权益固定 `.30`”的设定成分。** 该模型 `TM_ent=.30`、`μ=.50`，所以即使 `Ω>4`，转移上限也只有 `.15` 消费，`T_tax` 必然 `minC=.15`。这应归为“待遇上限假设 + 交付转化”，不能单独读成“税融资不足”。真正资源不足要看 `Ω` 与 `A_avail`；消费是否够要看 `μ` 与待遇规则（见 `p2_delivery`）。
 
@@ -290,15 +294,19 @@ Phase 1 S1 mild（`τ=1,θ=1`）：
 - `results/Phase2_model_zoo_summary.csv`：五 Agent `zoo_rows` 合并，4,234 行；保留 31 列 schema，另加 `source_file`、`consumption_floor_ratio`。
 - `results/Phase2_model_zoo_compact.csv`：按 `agent×model×calibration×route×terminal` 汇总 n、viable、success、中位数与首门。
 - `results/Phase2_fullgrid_counts.csv`：各 Agent 全网格/校准的 n、viable、success、首要门。
-- `results/Phase2_terminal_comparison.csv`：跨模型终局/制度/校准的关键行列（56 行）。
-- `results/figs/fig0_fullgrid_success.png`、`fig1_terminal_scatter.png`、`fig2_global_m_theta1.png`、`fig3_buyout_low_horizon.png`。
+- `results/Phase2_terminal_comparison.csv`：跨模型终局/制度/校准的关键行列（56 行，原始口径）。
+- `results/canonical/Phase2_model_zoo_canonical.csv` / `_compact.csv`：4,234 行 + `minC_ratio`、`claim_eff`、`eval_status`、`dual_impl_class` 等统一列。
+- `results/canonical/Phase2_terminal_canonical.csv` / `_summary.csv`：56 行终局同口径表及按 agent/calibration/terminal 的中位数汇总。
+- `results/canonical/Phase2_T_dual_audit.csv`：11 行 `T_dual` 审计（`tax_equivalent` / `equity_equivalent`）。
+- `results/canonical/CANONICAL_EVALUATION_CN.md` / `.md`：口径说明。
+- `results/figs/fig0_fullgrid_success.png`、`fig1_terminal_scatter.png`（canonical：`minC_ratio` vs `A/GDP`，`T_public_full` 以 × 标记）、`fig2_global_m_theta1.png`、`fig3_buyout_low_horizon.png`（`minC_ratio`）。
 - 各 Agent 原生产物：`agents/<agent>/outputs/{zoo_rows,model_grid,paths,failures}.csv`、`figs/`、`logs/run.log`、`params.json`、`report.md`、`SHA256SUMS.txt`。
 
 ### 9.2 复跑
 
 ```bash
 cd /home/user/p2_work/P5_work_20261222/phase2_20261223
-python3 scripts/build_phase2_summary.py
+python3 scripts/build_phase2_summary.py      # 末尾自动调用 build_canonical_evaluation.py
 python3 scripts/make_phase2_summary_figs.py
 python3 scripts/audit_phase2_outputs.py
 # 各 Agent
@@ -323,7 +331,7 @@ python3 agents/p2_politics/scripts/run_grid.py
 2. **四种终局？** `T_tax` 高公共流入、低资本/投资、消费常破；`T_equity` 高投资/产出但治理与补偿门；`T_mixed` 保资本但公共收入低；`T_buyout` 低摩擦可行、base/high 债务陷阱；`T_dual` 只是会计极限（`equity_div=0`）。
 3. **“θ=1 且 τ=1 最脆”是制度真命题吗？** 不是；Phase 1 的 `.058` q 是 `flight_tau+flight_theta` 相加的设定产物。结构模型中 `T_dual` 不额外崩塌；但 `τ=1` 的资本外流/投资停滞、`θ=1` 的治理/买断/交付成本各自真实。
 4. **如果 θ=1 不可行，卡在哪？** base/high 下：资本流动/全球协调、过渡债务/补偿、交付 μ、治理效率、政治合法性、税基定义。需要全球最低税+算力登记+信息交换、可信慢买断/基金、μ≥.8 交付、公共基金治理、先交付后加税；不是单参数。
-5. **如果可行，时间表与代价？** 仅 low 摩擦：20 年 mixed 路径债务峰值/GDP .52、通胀 .069、`minC .303`、`K/Y 2.73`、`Y_end .780`、治理 .043；10 年 mixed .643/.113/.300；5 年 buyout-first .896/.139/.300。5 年最快但贴上限，20 年更稳；base/high 无可行时间表。
+5. **如果可行，时间表与代价？** 仅 low 摩擦（`minC_ratio` 口径）：20 年 mixed 路径债务峰值/GDP .52、通胀 .069、`minC_ratio 1.01`、`K/Y 2.73`、`Y_end .780`、治理 .043；10 年 mixed .643/.113/1.00；5 年 buyout-first .896/.139/1.00。5 年最快但贴上限，20 年更稳；base/high 无可行时间表。所有可行路径的 `minC_ratio` 都在 1.0–1.2，没有宽裕余量。
 
 ---
 

@@ -23,18 +23,20 @@ ax.set_ylabel('full-grid phase2_success rate'); ax.set_ylim(0,1); ax.legend(titl
 ax.grid(axis='y',alpha=.3)
 plt.tight_layout(); plt.savefig(os.path.join(OUT,'fig0_fullgrid_success.png'),dpi=160); plt.close()
 # 2 terminal scatter
-tc=pd.read_csv(os.path.join(BASE,'results','Phase2_terminal_comparison.csv'))
-tc=tc[tc.terminal.notna()].copy()
+tc=pd.read_csv(os.path.join(BASE,'results','canonical','Phase2_terminal_canonical.csv'))
+tc=tc[tc.terminal.notna()&tc.terminal.astype(str).ne('nan')].copy()
 # restrict to canonical agents capital/buyout/global; politics all same minC
 fig,ax=plt.subplots(figsize=(9,6.5))
 colors={'T_tax':'#d62728','T_equity':'#1f77b4','T_mixed':'#2ca02c','T_buyout':'#9467bd','T_dual':'#7f7f7f'}
 for term,c in colors.items():
     q=tc[tc.terminal==term]
     if not len(q): continue
-    ax.scatter(q.A_end_over_GDP,q.consumption_floor_ratio,s=55,alpha=.75,label=term,color=c,edgecolor='white')
-ax.axhline(1,color='k',ls='--',lw=1,label='consumption floor')
+    lab='T_public_full (τ=1,θ=1; accounting limit)' if term=='T_dual' else term
+    ax.scatter(q.A_end_over_GDP,q.minC_ratio,s=55,alpha=.75,label=lab,color=c,edgecolor='white',
+               marker='x' if term=='T_dual' else 'o')
+ax.axhline(1,color='k',ls='--',lw=1,label='consumption floor (minC_ratio=1)')
 ax.axvline(1,color='gray',ls=':',lw=1,label='A/GDP=1')
-ax.set_xlabel('A_end / GDP'); ax.set_ylabel('min C / Cmin'); ax.set_title('Phase 2 terminal comparison: public claim vs consumption floor')
+ax.set_xlabel('A_end / GDP'); ax.set_ylabel('minC_ratio = min_t C_t / C_floor'); ax.set_title('Phase 2 terminal comparison (canonical): public claim vs consumption floor')
 ax.legend(fontsize=8,ncol=2); ax.grid(alpha=.3)
 plt.tight_layout(); plt.savefig(os.path.join(OUT,'fig1_terminal_scatter.png'),dpi=160); plt.close()
 # 3 global m
@@ -61,9 +63,10 @@ for order,c in [('expropriation','#7f7f7f'),('buyout-first','#d62728'),('mixed',
     if not len(z): continue
     agg=z.groupby('buyout_year').agg(debt=('debt_peak_use','median'),mc=('minC','median')).reset_index()
     axs[0].plot(agg.buyout_year,agg.debt,marker='o',label=order,color=c)
-    axs[1].plot(agg.buyout_year,agg.mc,marker='o',label=order,color=c)
+    axs[1].plot(agg.buyout_year,agg.mc/0.30,marker='o',label=order,color=c)  # canonical minC_ratio (buyout minC is C/GDP, floor .30)
 axs[0].set_title('low calibration: debt peak vs horizon (viable)'); axs[0].set_xlabel('buyout horizon H (years)'); axs[0].set_ylabel('median debt peak / GDP')
-axs[1].set_title('low calibration: consumption floor vs horizon (viable)'); axs[1].set_xlabel('buyout horizon H (years)'); axs[1].set_ylabel('median minC')
+axs[1].axhline(1,color='k',ls='--',lw=1)
+axs[1].set_title('low calibration: consumption floor ratio vs horizon (viable)'); axs[1].set_xlabel('buyout horizon H (years)'); axs[1].set_ylabel('median minC_ratio')
 for a in axs: a.grid(alpha=.3); a.legend(fontsize=8)
 plt.tight_layout(); plt.savefig(os.path.join(OUT,'fig3_buyout_low_horizon.png'),dpi=160); plt.close()
 print('done')
